@@ -239,18 +239,6 @@
   "trailer": "",
   "storyline": ""
  },
- "le-lievre|gonzague-legout": {
-  "key": "le-lievre|gonzague-legout",
-  "title": "Le Lièvre",
-  "director": "Gonzague Legout",
-  "cast": "",
-  "genre": "Thriller",
-  "country": "",
-  "duration_min": 95,
-  "poster": "https://all.web.img.acsta.net/img/5d/6d/5d6d7a370574ec6855da0b6fe28df243.jpg",
-  "trailer": "",
-  "storyline": ""
- },
  "paper-tiger|james-gray": {
   "key": "paper-tiger|james-gray",
   "title": "Paper Tiger",
@@ -356,18 +344,6 @@
   "country": "",
   "duration_min": 118,
   "poster": "https://all.web.img.acsta.net/img/1d/08/1d0857ae54a07b7f933a3c44ac820a7b.jpg",
-  "trailer": "",
-  "storyline": ""
- },
- "qui-brille-au-combat|josephine-japy": {
-  "key": "qui-brille-au-combat|josephine-japy",
-  "title": "Qui brille au combat",
-  "director": "Joséphine Japy",
-  "cast": "",
-  "genre": "Drame",
-  "country": "",
-  "duration_min": 100,
-  "poster": "",
   "trailer": "",
   "storyline": ""
  },
@@ -613,12 +589,12 @@
  },
  "wildwood-la-prophetie-de-la-foret|travis-knight": {
   "key": "wildwood-la-prophetie-de-la-foret|travis-knight",
-  "title": "Wildwood la prophétie de la forêt",
+  "title": "Wildwood : La Prophétie de la forêt",
   "director": "Travis Knight",
   "cast": "",
   "genre": "Animation",
   "country": "",
-  "duration_min": 131,
+  "duration_min": 132,
   "poster": "https://all.web.img.acsta.net/img/87/0f/870f6e354c2780e89b1aa90b02cb6735.jpg",
   "trailer": "",
   "storyline": ""
@@ -695,6 +671,30 @@
   "trailer": "",
   "storyline": ""
  },
+ "les-tontons-flingueurs|georges-lautner": {
+  "key": "les-tontons-flingueurs|georges-lautner",
+  "title": "Les Tontons flingueurs",
+  "director": "Georges Lautner",
+  "cast": "",
+  "genre": "Comédie",
+  "country": "",
+  "duration_min": 105,
+  "poster": "https://all.web.img.acsta.net/medias/nmedia/18/64/54/59/18889815.jpg",
+  "trailer": "",
+  "storyline": ""
+ },
+ "un-prophete|jacques-audiard": {
+  "key": "un-prophete|jacques-audiard",
+  "title": "Un prophète",
+  "director": "Jacques Audiard",
+  "cast": "",
+  "genre": "Policier",
+  "country": "",
+  "duration_min": 155,
+  "poster": "https://all.web.img.acsta.net/medias/nmedia/18/87/90/63/19980678.jpg",
+  "trailer": "",
+  "storyline": ""
+ },
  "ultraviolette-et-le-gang-des-cracheuses-de-sang|robin-hunzinger": {
   "key": "ultraviolette-et-le-gang-des-cracheuses-de-sang|robin-hunzinger",
   "title": "Ultraviolette et le gang des cracheuses de sang",
@@ -767,14 +767,14 @@
   "trailer": "",
   "storyline": ""
  },
- "infirmary|nicholas-pineda": {
-  "key": "infirmary|nicholas-pineda",
-  "title": "Infirmary",
-  "director": "Nicholas Pineda",
+ "les-habites-saison-2026-2027|les-habites": {
+  "key": "les-habites-saison-2026-2027|les-habites",
+  "title": "Les Habités Saison 2026 - 2027",
+  "director": "Les Habités",
   "cast": "",
-  "genre": "Épouvante-horreur",
+  "genre": "Spectacle",
   "country": "",
-  "duration_min": 87,
+  "duration_min": 90,
   "poster": "",
   "trailer": "",
   "storyline": ""
