@@ -1,51 +1,75 @@
 {
- "changer-l-eau-des-fleurs|jean-pierre-jeunet": {
-  "key": "changer-l-eau-des-fleurs|jean-pierre-jeunet",
-  "title": "CHANGER L'EAU DES FLEURS",
-  "director": "Jean-Pierre Jeunet",
-  "cast": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud",
+ "dune-troisieme-partie|denis-villeneuve": {
+  "key": "dune-troisieme-partie|denis-villeneuve",
+  "title": "DUNE : TROISIÈME PARTIE",
+  "director": "Denis Villeneuve",
+  "cast": "Timothée Chalamet, Zendaya, Jason Momoa",
+  "genre": "Action",
+  "country": "",
+  "duration_min": 151,
+  "poster": "https://www.ugc.fr/dynamique/films/07/17507/fr/poster/large/2129fe829e43bdd836a3219ee3636b3c_grey_28.jpg",
+  "trailer": "",
+  "storyline": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne."
+ },
+ "la-bola-negra|javier-calvo-javier-ambrossi": {
+  "key": "la-bola-negra|javier-calvo-javier-ambrossi",
+  "title": "LA BOLA NEGRA",
+  "director": "Javier Calvo, Javier Ambrossi",
+  "cast": "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
   "genre": "Drame",
   "country": "",
-  "duration_min": 138,
-  "poster": "https://www.ugc.fr/dynamique/films/60/18560/fr/poster/large/0332a2d334cbea8daf1ef07ddbe68a6f_grey_11.jpg",
+  "duration_min": 160,
+  "poster": "https://www.ugc.fr/dynamique/films/63/18263/fr/poster/large/2aaaeec1f24dd816fb91b12be2a8d8d9_grey_15.jpg",
   "trailer": "",
-  "storyline": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+  "storyline": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
  },
- "wildwood-la-prophetie-de-la-foret|travis-knight": {
-  "key": "wildwood-la-prophetie-de-la-foret|travis-knight",
-  "title": "WILDWOOD : LA PROPHETIE DE LA FORET",
-  "director": "Travis Knight",
+ "leo-le-chant-des-oceans|reza-memari": {
+  "key": "leo-le-chant-des-oceans|reza-memari",
+  "title": "LEO, LE CHANT DES OCEANS",
+  "director": "Reza Memari",
   "cast": "",
   "genre": "Famille",
   "country": "",
-  "duration_min": 131,
-  "poster": "https://www.ugc.fr/dynamique/films/62/18262/fr/poster/large/26749337cd4b0bd93e25962079780a8f_grey_21.jpg",
+  "duration_min": 91,
+  "poster": "https://www.ugc.fr/dynamique/films/61/18661/fr/poster/large/97666bf650063193c0d28528d50df967_grey_5.jpg",
   "trailer": "",
-  "storyline": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables."
+  "storyline": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter."
  },
- "le-chat-chapeaute|alessandro-carloni-erica-rivinoja": {
-  "key": "le-chat-chapeaute|alessandro-carloni-erica-rivinoja",
-  "title": "LE CHAT CHAPEAUTÉ",
-  "director": "Alessandro Carloni, Erica Rivinoja",
-  "cast": "",
-  "genre": "Comédie",
+ "avengers-doomsday|joe-russo-anthony-russo": {
+  "key": "avengers-doomsday|joe-russo-anthony-russo",
+  "title": "AVENGERS: DOOMSDAY",
+  "director": "Joe Russo, Anthony Russo",
+  "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
+  "genre": "Action",
   "country": "",
-  "duration_min": 107,
-  "poster": "https://www.ugc.fr/dynamique/films/57/17257/fr/poster/large/f6509a9e13b24278f5961d06bbbbf393_grey_36.jpg",
+  "duration_min": 151,
+  "poster": "https://www.ugc.fr/dynamique/images/affiches/avengers-doomsday_330x440.jpg",
   "trailer": "",
-  "storyline": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé."
+  "storyline": "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent."
  },
- "mariage-au-gout-d-orange|christophe-honore": {
-  "key": "mariage-au-gout-d-orange|christophe-honore",
-  "title": "MARIAGE AU GOUT D'ORANGE",
-  "director": "Christophe Honoré",
-  "cast": "Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher",
+ "carmen-l-oiseau-rebelle|sebastien-laudenbach": {
+  "key": "carmen-l-oiseau-rebelle|sebastien-laudenbach",
+  "title": "CARMEN, L'OISEAU REBELLE",
+  "director": "Sébastien Laudenbach",
+  "cast": "",
+  "genre": "Animation",
+  "country": "",
+  "duration_min": 91,
+  "poster": "https://www.ugc.fr/dynamique/films/65/18065/fr/poster/large/99f561c6fd04c19f09b4622b4b71ee5a_grey_25.jpg",
+  "trailer": "",
+  "storyline": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
+ },
+ "je-vois-des-immeubles-tomber-comme-la-foudre|clio-barnard": {
+  "key": "je-vois-des-immeubles-tomber-comme-la-foudre|clio-barnard",
+  "title": "JE VOIS DES IMMEUBLES TOMBER COMME LA FOUDRE",
+  "director": "Clio Barnard",
+  "cast": "Anthony Boyle, Joe Cole, Jay Lycurgo",
   "genre": "Comédie Dramatique",
   "country": "",
-  "duration_min": 115,
-  "poster": "https://www.ugc.fr/dynamique/films/06/18206/fr/poster/large/1b50049fc981113046fe9dc7c9aaa209_grey_10.jpg",
+  "duration_min": 110,
+  "poster": "https://www.ugc.fr/dynamique/films/27/18327/fr/poster/large/95a8bd858ab190fb111b99e7b5574923_grey_12.jpg",
   "trailer": "",
-  "storyline": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
+  "storyline": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien."
  },
  "le-corset|louis-clichy": {
   "key": "le-corset|louis-clichy",
@@ -71,6 +95,18 @@
   "trailer": "",
   "storyline": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©."
  },
+ "changer-l-eau-des-fleurs|jean-pierre-jeunet": {
+  "key": "changer-l-eau-des-fleurs|jean-pierre-jeunet",
+  "title": "CHANGER L'EAU DES FLEURS",
+  "director": "Jean-Pierre Jeunet",
+  "cast": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud",
+  "genre": "Drame",
+  "country": "",
+  "duration_min": 138,
+  "poster": "https://www.ugc.fr/dynamique/films/60/18560/fr/poster/large/0332a2d334cbea8daf1ef07ddbe68a6f_grey_11.jpg",
+  "trailer": "",
+  "storyline": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+ },
  "karma|guillaume-canet": {
   "key": "karma|guillaume-canet",
   "title": "KARMA",
@@ -95,30 +131,6 @@
   "trailer": "",
   "storyline": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
  },
- "asterix-le-royaume-de-nubie|alexandre-heboyan": {
-  "key": "asterix-le-royaume-de-nubie|alexandre-heboyan",
-  "title": "ASTERIX : LE ROYAUME DE NUBIE",
-  "director": "Alexandre Heboyan",
-  "cast": "",
-  "genre": "Famille",
-  "country": "",
-  "duration_min": 86,
-  "poster": "https://www.ugc.fr/dynamique/films/95/17495/fr/poster/large/5d822abd6caebdff0b065a16e93b7f76_grey_27.jpg",
-  "trailer": "",
-  "storyline": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants !"
- },
- "dune-troisieme-partie|denis-villeneuve": {
-  "key": "dune-troisieme-partie|denis-villeneuve",
-  "title": "DUNE : TROISIÈME PARTIE",
-  "director": "Denis Villeneuve",
-  "cast": "Timothée Chalamet, Zendaya, Jason Momoa",
-  "genre": "Action",
-  "country": "",
-  "duration_min": 151,
-  "poster": "https://www.ugc.fr/dynamique/films/07/17507/fr/poster/large/2129fe829e43bdd836a3219ee3636b3c_grey_28.jpg",
-  "trailer": "",
-  "storyline": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne."
- },
  "jupiter|alexandre-smia": {
   "key": "jupiter|alexandre-smia",
   "title": "JUPITER",
@@ -130,6 +142,18 @@
   "poster": "https://www.ugc.fr/dynamique/films/81/18381/fr/poster/large/2fabb861ff01b7c43b24c0cdafb0931a_grey_10.jpg",
   "trailer": "",
   "storyline": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
+ },
+ "asterix-le-royaume-de-nubie|alexandre-heboyan": {
+  "key": "asterix-le-royaume-de-nubie|alexandre-heboyan",
+  "title": "ASTERIX : LE ROYAUME DE NUBIE",
+  "director": "Alexandre Heboyan",
+  "cast": "",
+  "genre": "Famille",
+  "country": "",
+  "duration_min": 86,
+  "poster": "https://www.ugc.fr/dynamique/films/95/17495/fr/poster/large/5d822abd6caebdff0b065a16e93b7f76_grey_27.jpg",
+  "trailer": "",
+  "storyline": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants !"
  },
  "un-bon-petit-soldat|stephane-brize": {
   "key": "un-bon-petit-soldat|stephane-brize",
@@ -179,6 +203,18 @@
   "trailer": "",
   "storyline": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs."
  },
+ "wildwood-la-prophetie-de-la-foret|travis-knight": {
+  "key": "wildwood-la-prophetie-de-la-foret|travis-knight",
+  "title": "WILDWOOD : LA PROPHETIE DE LA FORET",
+  "director": "Travis Knight",
+  "cast": "",
+  "genre": "Famille",
+  "country": "",
+  "duration_min": 131,
+  "poster": "https://www.ugc.fr/dynamique/films/62/18262/fr/poster/large/26749337cd4b0bd93e25962079780a8f_grey_21.jpg",
+  "trailer": "",
+  "storyline": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables."
+ },
  "resident-evil|zach-cregger": {
   "key": "resident-evil|zach-cregger",
   "title": "RESIDENT EVIL",
@@ -190,18 +226,6 @@
   "poster": "https://www.ugc.fr/dynamique/films/91/17491/fr/poster/large/1d653b3f832f0f7ca7016e650207798f_grey_16.jpg",
   "trailer": "",
   "storyline": "Bryan, coursier médical, s'engage dans une course effrénée pour survivre, alors qu'autour de lui le monde s'enfonce dans un chaos total."
- },
- "hope|na-hong-jin": {
-  "key": "hope|na-hong-jin",
-  "title": "HOPE",
-  "director": "Na Hong-jin",
-  "cast": "Jung-Min Hwang, In-sung Zo, Jung Ho-Yeon",
-  "genre": "Action",
-  "country": "",
-  "duration_min": 157,
-  "poster": "https://www.ugc.fr/dynamique/films/37/18237/fr/poster/large/37eb88a0ce51e0295cac6fca4884a609_grey_23.jpg",
-  "trailer": "",
-  "storyline": "Au poste de police de Hope, Bum-seok et Sung-ae se démènent pour défendre leur village à la population vieillissante. Pendant ce temps, Sung-ki et ses amis partent à la poursuite de la bête dans la montagne mais se retrouvent eux-mêmes pris pour cible."
  },
  "billie-a-la-croisee-des-mondes|fawn-veerasunthorn-jason-hand": {
   "key": "billie-a-la-croisee-des-mondes|fawn-veerasunthorn-jason-hand",
@@ -215,6 +239,18 @@
   "trailer": "",
   "storyline": "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique."
  },
+ "le-pere-noel-est-une-ordure|jean-marie-poire": {
+  "key": "le-pere-noel-est-une-ordure|jean-marie-poire",
+  "title": "LE PERE NOEL EST UNE ORDURE",
+  "director": "Jean-Marie Poiré",
+  "cast": "Anémone, Josiane Balasko, Marie-Anne Chazel",
+  "genre": "Comédie",
+  "country": "",
+  "duration_min": 91,
+  "poster": "https://www.ugc.fr/dynamique/films/79/1579/fr/poster/large/c5848ee8609edda26154f4a94a988121_grey_2.jpg",
+  "trailer": "",
+  "storyline": "La permanence téléphonique parisienne SOS détresse-amitié est perturbée le soir de Noël par l'arrivée de personnages marginaux farfelus qui provoquent des catastrophes en chaîne."
+ },
  "la-la-land|damien-chazelle": {
   "key": "la-la-land|damien-chazelle",
   "title": "LA LA LAND",
@@ -227,17 +263,17 @@
   "trailer": "",
   "storyline": "Au cœur de Los Angeles, une actrice en devenir prénommée Mia sert des cafés entre deux auditions. De son côté, Sebastian, passionné de jazz, joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deux sont bien loin de la vie rêvée à laquelle ils aspirent…"
  },
- "il-faut-bruler-maman|": {
-  "key": "il-faut-bruler-maman|",
-  "title": "IL FAUT BRULER MAMAN",
-  "director": "",
-  "cast": "Louise Coldefy, Julia Piaton, Artus",
-  "genre": "",
+ "hunger-games-lever-de-soleil-sur-la-moisson|francis-lawrence": {
+  "key": "hunger-games-lever-de-soleil-sur-la-moisson|francis-lawrence",
+  "title": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON",
+  "director": "Francis Lawrence",
+  "cast": "Joseph Zada, Whitney Peak, Mckenna Grace",
+  "genre": "Action",
   "country": "",
-  "duration_min": 81,
-  "poster": "https://www.ugc.fr/dynamique/films/68/17968/fr/poster/large/b722617d1263956a4b556c739a49afc3_grey_4.jpg",
+  "duration_min": 158,
+  "poster": "https://www.ugc.fr/dynamique/films/01/17601/fr/poster/large/f124e39fa139536fceb9005cab53fc04_grey_26.jpg",
   "trailer": "",
-  "storyline": "Dans une famille de croque-morts, deux s?urs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s'accorder pour brûler Maman ?"
+  "storyline": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés."
  },
  "behemoth|tony-gilroy": {
   "key": "behemoth|tony-gilroy",
@@ -287,53 +323,17 @@
   "trailer": "",
   "storyline": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika. Ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui lors de la prise de pouvoir du parti nazi."
  },
- "forty-love|pierre-ange-carlotti": {
-  "key": "forty-love|pierre-ange-carlotti",
-  "title": "FORTY LOVE",
-  "director": "Pierre-Ange Carlotti",
-  "cast": "Paul Kircher, Romeo Beckham, Guillaume Canet",
-  "genre": "Thriller",
+ "mariage-au-gout-d-orange|christophe-honore": {
+  "key": "mariage-au-gout-d-orange|christophe-honore",
+  "title": "MARIAGE AU GOUT D'ORANGE",
+  "director": "Christophe Honoré",
+  "cast": "Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher",
+  "genre": "Comédie Dramatique",
   "country": "",
-  "duration_min": 97,
-  "poster": "https://www.ugc.fr/dynamique/films/23/18323/fr/poster/large/11a6a85afebfcb2a1afc709b8fb52794_grey_8.jpg",
+  "duration_min": 115,
+  "poster": "https://www.ugc.fr/dynamique/films/06/18206/fr/poster/large/1b50049fc981113046fe9dc7c9aaa209_grey_10.jpg",
   "trailer": "",
-  "storyline": "Sacha Gallo a 21 ans et ne sait faire qu’une chose : jouer au tennis. L’arrivée d’un nouveau rival va bouleverser ses certitudes. Sacha devra faire face à un autre défi : l’amour."
- },
- "hunger-games-lever-de-soleil-sur-la-moisson|francis-lawrence": {
-  "key": "hunger-games-lever-de-soleil-sur-la-moisson|francis-lawrence",
-  "title": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON",
-  "director": "Francis Lawrence",
-  "cast": "Joseph Zada, Whitney Peak, Mckenna Grace",
-  "genre": "Action",
-  "country": "",
-  "duration_min": 158,
-  "poster": "https://www.ugc.fr/dynamique/films/01/17601/fr/poster/large/f124e39fa139536fceb9005cab53fc04_grey_26.jpg",
-  "trailer": "",
-  "storyline": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés."
- },
- "le-sabre-des-gardiens|yuen-woo-ping": {
-  "key": "le-sabre-des-gardiens|yuen-woo-ping",
-  "title": "LE SABRE DES GARDIENS",
-  "director": "Yuen Woo-Ping",
-  "cast": "Jing Wu, Nicholas Tse, Yosh Yu",
-  "genre": "Action",
-  "country": "",
-  "duration_min": 126,
-  "poster": "https://www.ugc.fr/dynamique/films/69/18469/fr/poster/large/005e5ba856cd2e9a41de055e2274b76c_grey_6.jpg",
-  "trailer": "",
-  "storyline": "Fin de la dynastie Sui, vers l’an 600, en Chine. Dao Ma, ancien soldat devenu chasseur de primes, accepte d’escorter un mystérieux personnage masqué jusqu’à Chang’an, afin de s’acquitter d’une dette envers son vénérable ami, le chef du Clan Mo."
- },
- "les-braves|lukas-dhont": {
-  "key": "les-braves|lukas-dhont",
-  "title": "LES BRAVES",
-  "director": "Lukas Dhont",
-  "cast": "Emmanuel Macchia, Valentin Campagne, Jonas Wertz",
-  "genre": "Romance",
-  "country": "",
-  "duration_min": 128,
-  "poster": "https://www.ugc.fr/dynamique/films/83/18283/fr/poster/large/f9878d8018f1c89eda8fd60351691840_grey_13.jpg",
-  "trailer": "",
-  "storyline": "Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes."
+  "storyline": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
  },
  "mon-beau-pere-ma-belle-fille-et-moi|john-hamburg": {
   "key": "mon-beau-pere-ma-belle-fille-et-moi|john-hamburg",
@@ -347,18 +347,6 @@
   "trailer": "",
   "storyline": "Un nouveau film de la franchise Mon beau-père et moi."
  },
- "mon-fils-president|mathias-mlekuz": {
-  "key": "mon-fils-president|mathias-mlekuz",
-  "title": "MON FILS PRESIDENT",
-  "director": "Mathias Mlekuz",
-  "cast": "Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz",
-  "genre": "Comédie",
-  "country": "",
-  "duration_min": 80,
-  "poster": "https://www.ugc.fr/dynamique/films/59/18159/fr/poster/large/f825b352d6167e959bf9e1ff5c54f681_grey_11.jpg",
-  "trailer": "",
-  "storyline": "Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent."
- },
  "paper-tiger|james-gray": {
   "key": "paper-tiger|james-gray",
   "title": "PAPER TIGER",
@@ -371,101 +359,17 @@
   "trailer": "",
   "storyline": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
  },
- "un-peu-avant-minuit|nicolas-pariser": {
-  "key": "un-peu-avant-minuit|nicolas-pariser",
-  "title": "UN PEU AVANT MINUIT",
-  "director": "Nicolas Pariser",
-  "cast": "Melvil Poupaud, Chiara Mastroianni, Golshifteh Farahani",
-  "genre": "Comédie Dramatique",
-  "country": "",
-  "duration_min": 111,
-  "poster": "https://www.ugc.fr/dynamique/films/53/18353/fr/poster/large/6d9fa130d4f69259a5b7534fb748d186_grey_12.jpg",
-  "trailer": "",
-  "storyline": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
- },
- "violent-night-2|tommy-wirkola": {
-  "key": "violent-night-2|tommy-wirkola",
-  "title": "VIOLENT NIGHT 2",
-  "director": "Tommy Wirkola",
-  "cast": "David Harbour, Kristen Bell, Jared Harris",
-  "genre": "Action",
-  "country": "",
-  "duration_min": 110,
-  "poster": "https://www.ugc.fr/dynamique/films/03/17503/fr/poster/large/5c713bfabf643dd093071a507cb30c5a_grey_8.jpg",
-  "trailer": "",
-  "storyline": "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez."
- },
- "carmen-l-oiseau-rebelle|sebastien-laudenbach": {
-  "key": "carmen-l-oiseau-rebelle|sebastien-laudenbach",
-  "title": "CARMEN, L'OISEAU REBELLE",
-  "director": "Sébastien Laudenbach",
+ "le-chat-chapeaute|alessandro-carloni-erica-rivinoja": {
+  "key": "le-chat-chapeaute|alessandro-carloni-erica-rivinoja",
+  "title": "LE CHAT CHAPEAUTÉ",
+  "director": "Alessandro Carloni, Erica Rivinoja",
   "cast": "",
-  "genre": "Animation",
-  "country": "",
-  "duration_min": 91,
-  "poster": "https://www.ugc.fr/dynamique/films/65/18065/fr/poster/large/99f561c6fd04c19f09b4622b4b71ee5a_grey_25.jpg",
-  "trailer": "",
-  "storyline": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
- },
- "la-bola-negra|javier-calvo-javier-ambrossi": {
-  "key": "la-bola-negra|javier-calvo-javier-ambrossi",
-  "title": "LA BOLA NEGRA",
-  "director": "Javier Calvo, Javier Ambrossi",
-  "cast": "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
-  "genre": "Drame",
-  "country": "",
-  "duration_min": 160,
-  "poster": "https://www.ugc.fr/dynamique/films/63/18263/fr/poster/large/2aaaeec1f24dd816fb91b12be2a8d8d9_grey_15.jpg",
-  "trailer": "",
-  "storyline": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
- },
- "je-vois-des-immeubles-tomber-comme-la-foudre|clio-barnard": {
-  "key": "je-vois-des-immeubles-tomber-comme-la-foudre|clio-barnard",
-  "title": "JE VOIS DES IMMEUBLES TOMBER COMME LA FOUDRE",
-  "director": "Clio Barnard",
-  "cast": "Anthony Boyle, Joe Cole, Jay Lycurgo",
-  "genre": "Comédie Dramatique",
-  "country": "",
-  "duration_min": 110,
-  "poster": "https://www.ugc.fr/dynamique/films/27/18327/fr/poster/large/95a8bd858ab190fb111b99e7b5574923_grey_12.jpg",
-  "trailer": "",
-  "storyline": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien."
- },
- "avengers-doomsday|joe-russo-anthony-russo": {
-  "key": "avengers-doomsday|joe-russo-anthony-russo",
-  "title": "AVENGERS: DOOMSDAY",
-  "director": "Joe Russo, Anthony Russo",
-  "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
-  "genre": "Action",
-  "country": "",
-  "duration_min": 151,
-  "poster": "https://www.ugc.fr/dynamique/images/affiches/avengers-doomsday_330x440.jpg",
-  "trailer": "",
-  "storyline": "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent."
- },
- "leo-le-chant-des-oceans|reza-memari": {
-  "key": "leo-le-chant-des-oceans|reza-memari",
-  "title": "LEO, LE CHANT DES OCEANS",
-  "director": "Reza Memari",
-  "cast": "",
-  "genre": "Famille",
-  "country": "",
-  "duration_min": 91,
-  "poster": "https://www.ugc.fr/dynamique/films/61/18661/fr/poster/large/97666bf650063193c0d28528d50df967_grey_4.jpg",
-  "trailer": "",
-  "storyline": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter."
- },
- "le-pere-noel-est-une-ordure|jean-marie-poire": {
-  "key": "le-pere-noel-est-une-ordure|jean-marie-poire",
-  "title": "LE PERE NOEL EST UNE ORDURE",
-  "director": "Jean-Marie Poiré",
-  "cast": "Anémone, Josiane Balasko, Marie-Anne Chazel",
   "genre": "Comédie",
   "country": "",
-  "duration_min": 91,
-  "poster": "https://www.ugc.fr/dynamique/films/79/1579/fr/poster/large/c5848ee8609edda26154f4a94a988121_grey_2.jpg",
+  "duration_min": 107,
+  "poster": "https://www.ugc.fr/dynamique/films/57/17257/fr/poster/large/f6509a9e13b24278f5961d06bbbbf393_grey_36.jpg",
   "trailer": "",
-  "storyline": "La permanence téléphonique parisienne SOS détresse-amitié est perturbée le soir de Noël par l'arrivée de personnages marginaux farfelus qui provoquent des catastrophes en chaîne."
+  "storyline": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé."
  },
  "jumanji-bienvenue-dans-notre-monde|jake-kasdan": {
   "key": "jumanji-bienvenue-dans-notre-monde|jake-kasdan",
@@ -474,8 +378,8 @@
   "cast": "Dwayne Johnson, Jack Black, Karen Gillan",
   "genre": "Action",
   "country": "",
-  "duration_min": 125,
-  "poster": "https://www.ugc.fr/dynamique/films/04/17504/fr/poster/large/228f67224e6ed8c4b53925421847d4e0_grey_23.jpg",
+  "duration_min": 121,
+  "poster": "https://www.ugc.fr/dynamique/films/04/17504/fr/poster/large/228f67224e6ed8c4b53925421847d4e0_grey_25.jpg",
   "trailer": "",
   "storyline": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
  },
@@ -587,17 +491,17 @@
   "trailer": "",
   "storyline": "Lucy vit avec sa famille dans un village sur une petite île isolée. Ses dons extraordinaires suscitent le rejet des habitants. Lorsqu'elle rencontre Milly - une petite fille qu'elle seule peut voir - Lucy embarque dans une grande aventure pour percer le secret de ses mystérieux pouvoirs."
  },
- "demain-je-tombe-amoureux|martin-provost": {
-  "key": "demain-je-tombe-amoureux|martin-provost",
-  "title": "DEMAIN JE TOMBE AMOUREUX",
-  "director": "Martin Provost",
-  "cast": "Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni",
-  "genre": "Comédie",
+ "hope|na-hong-jin": {
+  "key": "hope|na-hong-jin",
+  "title": "HOPE",
+  "director": "Na Hong-jin",
+  "cast": "Jung-Min Hwang, In-sung Zo, Jung Ho-Yeon",
+  "genre": "Action",
   "country": "",
-  "duration_min": 107,
-  "poster": "https://www.ugc.fr/dynamique/films/64/18064/fr/poster/large/3858f877d88532b0c1a8da62e26b8b2c_grey_15.jpg",
+  "duration_min": 157,
+  "poster": "https://www.ugc.fr/dynamique/films/37/18237/fr/poster/large/37eb88a0ce51e0295cac6fca4884a609_grey_23.jpg",
   "trailer": "",
-  "storyline": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, découvre que sa femme l’a quitté. Trois rencontres vont alors l’aider à se réinventer."
+  "storyline": "Au poste de police de Hope, Bum-seok et Sung-ae se démènent pour défendre leur village à la population vieillissante. Pendant ce temps, Sung-ki et ses amis partent à la poursuite de la bête dans la montagne mais se retrouvent eux-mêmes pris pour cible."
  },
  "angry-birds-la-grande-envolee|john-rice": {
   "key": "angry-birds-la-grande-envolee|john-rice",
@@ -606,8 +510,8 @@
   "cast": "",
   "genre": "Famille",
   "country": "",
-  "duration_min": 90,
-  "poster": "https://www.ugc.fr/dynamique/films/13/17713/fr/poster/large/ab526f846201e888649223195b50d77d_grey_13.jpg",
+  "duration_min": 98,
+  "poster": "https://www.ugc.fr/dynamique/films/13/17713/fr/poster/large/ab526f846201e888649223195b50d77d_grey_15.jpg",
   "trailer": "",
   "storyline": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
  },
@@ -623,6 +527,18 @@
   "trailer": "",
   "storyline": "Terminez l’année en apothéose avec un événement exceptionnel : BTS sur grand écran ! L’aventure bat tous les records et se poursuit à travers l’Asie : la tournée historique de BTS arrive au cinéma ! En décembre, retrouvez BTS à Jakarta pour un final grandiose et vibrez au rythme de performances spectaculaires, portées par toute l’énergie et l’intensité de leur tournée des stades."
  },
+ "gilles-united|gregoire-ludig": {
+  "key": "gilles-united|gregoire-ludig",
+  "title": "GILLES UNITED",
+  "director": "Grégoire Ludig",
+  "cast": "Grégoire Ludig, Nina Meurisse, Benjamin Tranié",
+  "genre": "Comédie",
+  "country": "",
+  "duration_min": 93,
+  "poster": "https://www.ugc.fr/dynamique/films/06/18606/fr/poster/large/cc53a200dd805194706e1129b675cf4f_grey_3.jpg",
+  "trailer": "",
+  "storyline": "Gilles Le Diben, 41 ans, supervise des démarrages en côte sur les routes de Bretagne. Jusqu’au jour où sa femme Marie, directrice de l'auto-école pour laquelle il travaille sans passion est contrainte de le licencier, et finit par le quitter. Mais Gilles ne va pas se laisser abattre."
+ },
  "meli-melo|leah-nelson": {
   "key": "meli-melo|leah-nelson",
   "title": "MELI-MELO",
@@ -631,7 +547,7 @@
   "genre": "Drame",
   "country": "",
   "duration_min": 102,
-  "poster": "https://www.ugc.fr/dynamique/films/31/18331/fr/poster/large/f29ca8c1caca5d0caed75d0c4baf996a_grey_11.jpg",
+  "poster": "https://www.ugc.fr/dynamique/films/31/18331/fr/poster/large/f29ca8c1caca5d0caed75d0c4baf996a_grey_12.jpg",
   "trailer": "",
   "storyline": "San Francisco, fin des années 90. Sarah, jeune illustratrice, voit enfin ses premiers dessins publiés. Elle tombe amoureuse de Donimo et goûte à la liberté que sa petite ville natale ne lui a jamais offerte. Elle n’oublie pas ses parents, sa sœur et ses tantes, restés à l’autre bout du pays : une famille aimante qui rit de tout. Mais un jour quelque chose change chez sa mère, d’ordinaire si lumineuse…"
  },
@@ -790,6 +706,30 @@
   "poster": "https://www.ugc.fr/dynamique/films/74/18274/fr/poster/large/5d7528efb420c00ee3482aaef4ef044c_grey_0.jpg",
   "trailer": "",
   "storyline": "Représentation du 1er juillet 2027 | Dorante est éperdument amoureux d'Araminte, une riche veuve, mais sa condition modeste lui interdit de la courtiser ouvertement. Son ancien valet Dubois imagine alors un stratagème : faire engager Dorante comme intendant afin qu'il puisse l'approcher et, peut-être, se faire aimer d'elle. Mais Madame Argante pousse sa fille à épouser un comte… Tout repose sur le cœur d'Araminte."
+ },
+ "la-bataille-de-gaulle-partie-1-l-age-de-fer|antonin-baudry": {
+  "key": "la-bataille-de-gaulle-partie-1-l-age-de-fer|antonin-baudry",
+  "title": "LA BATAILLE DE GAULLE - PARTIE 1 : L'ÂGE DE FER",
+  "director": "Antonin Baudry",
+  "cast": "Simon Abkarian, Simon Russell Beale, Florian Lesieur",
+  "genre": "Thriller",
+  "country": "",
+  "duration_min": 159,
+  "poster": "https://www.ugc.fr/dynamique/films/76/17876/fr/poster/large/61dec3511b1ef0a65757a438ca898bbb_grey_39.jpg",
+  "trailer": "",
+  "storyline": "Juin 1940. La France s'effondre et signe l’armistice. Au milieu du chaos, un homme refuse de céder. Seul contre tous, ce général inconnu s'échappe vers Londres pour sauver ce qu'il reste d'un rêve : la liberté."
+ },
+ "la-bataille-de-gaulle-partie-2-j-ecris-ton-nom|antonin-baudry": {
+  "key": "la-bataille-de-gaulle-partie-2-j-ecris-ton-nom|antonin-baudry",
+  "title": "LA BATAILLE DE GAULLE - PARTIE 2 : J'ÉCRIS TON NOM",
+  "director": "Antonin Baudry",
+  "cast": "Simon Abkarian, Niels Schneider, Anamaria Vartolomei",
+  "genre": "Thriller",
+  "country": "",
+  "duration_min": 160,
+  "poster": "https://www.ugc.fr/dynamique/films/77/17877/fr/poster/large/feaf214ef84e96e437f8c65e7c540e86_grey_32.jpg",
+  "trailer": "",
+  "storyline": "Juin 1940. La France s'effondre et signe l’armistice. Au milieu du chaos, un homme refuse de céder. Seul contre tous, ce général inconnu s'échappe vers Londres pour sauver ce qu'il reste d'un rêve : la liberté."
  },
  "casse-noisette-the-royal-ballet|peter-wright": {
   "key": "casse-noisette-the-royal-ballet|peter-wright",
@@ -971,6 +911,78 @@
   "trailer": "",
   "storyline": "A Hollywood, durant la nuit, Rita, une jeune femme, devient amnésique suite à un accident de voiture sur la route de Mulholland Drive. Elle fait la rencontre de Betty Elms, une actrice en devenir qui vient juste de débarquer à Los Angeles..."
  },
+ "lost-in-translation|sofia-coppola": {
+  "key": "lost-in-translation|sofia-coppola",
+  "title": "LOST IN TRANSLATION",
+  "director": "Sofia Coppola",
+  "cast": "Bill Murray, Scarlett Johansson, Giovanni Ribisi",
+  "genre": "Comédie Dramatique",
+  "country": "",
+  "duration_min": 102,
+  "poster": "https://www.ugc.fr/dynamique/films/05/5305/fr/poster/large/18365406_grey_0.jpg",
+  "trailer": "",
+  "storyline": "Bob, acteur sur le déclin, se rend à Tokyo pour touner un spot publicitaire. Dans le même hôtel que lui se trouve Charlotte, une Américaine accompagnant son mari, photographe de mode. Se sentant délaissée, celle-ci cherche un peu d'attention..."
+ },
+ "the-social-network|david-fincher": {
+  "key": "the-social-network|david-fincher",
+  "title": "THE SOCIAL NETWORK",
+  "director": "David Fincher",
+  "cast": "Jesse Eisenberg, Justin Timberlake, Andrew Garfield",
+  "genre": "Drame",
+  "country": "",
+  "duration_min": 121,
+  "poster": "https://www.ugc.fr/dynamique/films/00/8400/fr/poster/large/19534550_grey_671.jpg",
+  "trailer": "",
+  "storyline": "Film retraçant l'épopée du site Facebook, de sa création sur le campus de Harvard en 2004 à l'incontournable réseau communautaire et social qu'il est devenu aujourd'hui."
+ },
+ "laurence-anyways|xavier-dolan": {
+  "key": "laurence-anyways|xavier-dolan",
+  "title": "LAURENCE ANYWAYS",
+  "director": "Xavier Dolan",
+  "cast": "Melvil Poupaud, Suzanne Clément, Nathalie Baye",
+  "genre": "Drame",
+  "country": "",
+  "duration_min": 168,
+  "poster": "https://www.ugc.fr/dynamique/films/25/9125/fr/poster/large/20138436_grey_6.jpg",
+  "trailer": "",
+  "storyline": "Laurence Anyways, c'est l'histoire d'un amour impossible.Le jour de son trentième anniversaire, Laurence, qui est très amoureux de Fred, révèle à celle-ci, après d'abstruses circonlocutions, son désir de devenir une femme."
+ },
+ "premier-contact-arrival|denis-villeneuve": {
+  "key": "premier-contact-arrival|denis-villeneuve",
+  "title": "PREMIER CONTACT - ARRIVAL",
+  "director": "Denis Villeneuve",
+  "cast": "Amy Adams, Jeremy Renner, Forest Whitaker",
+  "genre": "Science Fiction",
+  "country": "",
+  "duration_min": 117,
+  "poster": "https://www.ugc.fr/dynamique/films/36/11336/fr/poster/large/414639_grey_13.jpg",
+  "trailer": "",
+  "storyline": "Lorsque de mystérieux vaisseaux venus du fond de l’espace surgissent un peu partout sur Terre, une équipe d’experts est rassemblée sous la direction de la linguiste Louise Banks afin de tenter de comprendre leurs intentions."
+ },
+ "infernal-affairs|alan-mak-andrew-lau": {
+  "key": "infernal-affairs|alan-mak-andrew-lau",
+  "title": "INFERNAL AFFAIRS",
+  "director": "Alan Mak, Andrew Lau",
+  "cast": "Tony Leung Chiu-Wai, Eric Tsang, Andy Lau",
+  "genre": "Thriller",
+  "country": "",
+  "duration_min": 97,
+  "poster": "https://www.ugc.fr/dynamique/films/05/5605/fr/poster/large/3149218_grey_4055.jpg",
+  "trailer": "",
+  "storyline": "A Hong Kong, la police locale et une triade se livrent à une lutte impitoyable. Pour défendre ses intérêts, Sam, le parrain de la mafia, décide d’infiltrer Lau dans la police. Dans le même temps, le commissaire Wong envoie son meilleur élément, Chan, comme taupe dans la mafia."
+ },
+ "get-out|jordan-peele": {
+  "key": "get-out|jordan-peele",
+  "title": "GET OUT",
+  "director": "Jordan Peele",
+  "cast": "Daniel Kaluuya, Allison Williams, Catherine Keener",
+  "genre": "Thriller",
+  "country": "",
+  "duration_min": 104,
+  "poster": "https://www.ugc.fr/dynamique/films/61/11561/fr/poster/large/487327_grey_9.jpg",
+  "trailer": "",
+  "storyline": "Couple mixte, Chris et sa petite amie Rose  filent le parfait amour. Le moment est donc venu de rencontrer la belle famille, Missy et Dean lors d’un week-end sur leur domaine dans le nord de l’État. Chris commence par penser que l’atmosphère tendue est liée à leur différence de couleur de peau, mais très vite une série d’incidents de plus en plus inquiétants lui permet de découvrir l’inimaginable."
+ },
  "le-noel-d-ernest-et-celestine|aurelie-raphael": {
   "key": "le-noel-d-ernest-et-celestine|aurelie-raphael",
   "title": "LE NOEL D'ERNEST ET CELESTINE",
@@ -983,65 +995,17 @@
   "trailer": "",
   "storyline": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
  },
- "papa-ou-t-es|basile-monnot-samy-bouyssie": {
-  "key": "papa-ou-t-es|basile-monnot-samy-bouyssie",
-  "title": "PAPA OÙ T'ES ?",
-  "director": "Basile Monnot, Samy Bouyssié",
-  "cast": "",
-  "genre": "Documentaire",
+ "werwulf|robert-eggers": {
+  "key": "werwulf|robert-eggers",
+  "title": "WERWULF",
+  "director": "Robert Eggers",
+  "cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
+  "genre": "Epouvante-horreur",
   "country": "",
-  "duration_min": 101,
-  "poster": "https://www.ugc.fr/dynamique/films/29/18529/fr/poster/large/2d5be7939e2b342391de951db5694ca7_grey_12.jpg",
+  "duration_min": 120,
+  "poster": "https://www.ugc.fr/dynamique/films/09/17509/fr/poster/large/ce26d4103b6ce3af22abfca7d36bb8f5_grey_13.jpg",
   "trailer": "",
-  "storyline": "À 27 ans, Nicolas n’a presque aucun souvenir de son enfance et n’a jamais connu son père. Séparé de sa mère à l’âge de trois ans, il a grandi placé entre familles d’accueil et foyers. Décidé à retrouver ce père qui l’a abandonné à la naissance, Nicolas récupère son dossier de l’Aide sociale à l’enfance et se lance sur sa trace. Une enquête qui va le mener jusqu’au Sénégal, à la rencontre de sa famille et d’une histoire qu’il connaît à peine."
- },
- "casino-royale|martin-campbell": {
-  "key": "casino-royale|martin-campbell",
-  "title": "CASINO ROYALE",
-  "director": "Martin Campbell",
-  "cast": "Daniel Craig, Eva Green, Mads Mikkelsen",
-  "genre": "Action",
-  "country": "",
-  "duration_min": 144,
-  "poster": "https://www.ugc.fr/dynamique/films/86/6586/fr/poster/large/21653a8be4a3eac32ec40cd03bab99b8_grey_138.jpg",
-  "trailer": "",
-  "storyline": "Les débuts de James Bond au service secret de sa Majesté, comment il acquiert le statut d'agent 007 et sa première mission consistant à déjouer les plans machiavéliques du Chiffre, le banquier d'une organisation terroriste internationale."
- },
- "tombe-du-ciel|mohamed-hamidi": {
-  "key": "tombe-du-ciel|mohamed-hamidi",
-  "title": "TOMBE DU CIEL",
-  "director": "Mohamed Hamidi",
-  "cast": "Ilyes Djadel, Josiane Balasko, Fred Testot",
-  "genre": "Famille",
-  "country": "",
-  "duration_min": 92,
-  "poster": "https://www.ugc.fr/dynamique/films/50/17950/fr/poster/large/78a70db88122966584f6dd674da06a6d_grey_8.jpg",
-  "trailer": "",
-  "storyline": "Ilyes mène une vie joyeuse dans la banlieue de Roubaix. Seul problème : le bac. Après avoir échoué deux fois, c’est sa dernière chance de l’avoir et de rendre enfin fier ses parents. Mais un incendie survient pendant le bac blanc, et on l’accuse d’en être à l’origine… Exclu de son lycée, il doit quitter son quartier et aller dans le seul établissement qui l’accepte : le pensionnat catholique de Saint-Albert-le-Grand, en Bourgogne. Entre choc des cultures et quête de rédemption, Ilyes va devoir surmonter ses préjugés… Et ceux des autres."
- },
- "scrooge|ti-west": {
-  "key": "scrooge|ti-west",
-  "title": "SCROOGE",
-  "director": "Ti West",
-  "cast": "Johnny Depp, Rupert Grint, Daisy Ridley",
-  "genre": "Aventure",
-  "country": "",
-  "duration_min": 116,
-  "poster": "https://www.ugc.fr/dynamique/films/01/17801/fr/poster/large/ee1d9a9f275b9d7332cf8dff0c5dfd27_grey_11.jpg",
-  "trailer": "",
-  "storyline": "Pour changer son futur, Scrooge va revivre son passé."
- },
- "spider-man-brand-new-brand-new-day|destin-daniel-cretton": {
-  "key": "spider-man-brand-new-brand-new-day|destin-daniel-cretton",
-  "title": "SPIDER-MAN : 'BRAND NEW' BRAND NEW DAY",
-  "director": "Destin Daniel Cretton",
-  "cast": "Tom Holland, Zendaya, Sadie Sink",
-  "genre": "Action",
-  "country": "",
-  "duration_min": 152,
-  "poster": "https://www.ugc.fr/dynamique/films/13/18713/fr/poster/large/ba3e4b5cd714efedcfc48a661e55ba61_grey_4.jpg",
-  "trailer": "",
-  "storyline": "C’est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d’avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu’il n’est peut-être pas en mesure de contrôler. Et pourtant, c’est cette mutation qui pourrait être sa seule chance de s’opposer à un adversaire terrifiant, capable d’agir sans jamais être repéré et prêt à s’attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l’a pas oublié…"
+  "storyline": "Le film raconte l’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destruction dans un village."
  },
  "patients|grand-corps-malade-mehdi-idir": {
   "key": "patients|grand-corps-malade-mehdi-idir",
@@ -1055,30 +1019,6 @@
   "trailer": "",
   "storyline": "On n'est pas sérieux quand on a 17 ans. 20 ans non plus d'ailleurs. Et on fait parfois des bêtises sans se rendre compte des conséquences. Dans le cas de Ben, la vie se charge de lui rappeler la leçon et le voilà coulé sur un lit tétraplégique."
  },
- "la-famille-indienne|karan-johar": {
-  "key": "la-famille-indienne|karan-johar",
-  "title": "LA FAMILLE INDIENNE",
-  "director": "Karan Johar",
-  "cast": "Shah Rukh Khan, Kajol Devgn, Amitabh Bachchan",
-  "genre": "Romance",
-  "country": "",
-  "duration_min": 210,
-  "poster": "https://www.ugc.fr/dynamique/films/85/5485/fr/poster/large/1a5f691db61ef1404623f1abfd4852b1_grey_1.jpg",
-  "trailer": "",
-  "storyline": "Un homme d'affaires et sa femme ont beau aimer leurs enfants, ils décident de déshériter leur fils adoptif quand ce dernier épouse une femme d'un milieu social inférieur."
- },
- "maatrubhumi-hindi|apoorva-lakhia": {
-  "key": "maatrubhumi-hindi|apoorva-lakhia",
-  "title": "MAATRUBHUMI - HINDI",
-  "director": "Apoorva Lakhia",
-  "cast": "Salman Khan, Chitrangada Singh, Mukesh Rishi",
-  "genre": "Action",
-  "country": "",
-  "duration_min": 155,
-  "poster": "https://www.ugc.fr/dynamique/films/28/18728/fr/poster/large/f4d6a5dedb7f9439ea0cc2e174eeac3d_grey_0.jpg",
-  "trailer": "",
-  "storyline": ""
- },
  "le-merveilleux-hiver-de-tom-le-chat|joost-van-den-bosch-erick-verkerk": {
   "key": "le-merveilleux-hiver-de-tom-le-chat|joost-van-den-bosch-erick-verkerk",
   "title": "LE MERVEILLEUX HIVER DE TOM LE CHAT",
@@ -1091,41 +1031,41 @@
   "trailer": "",
   "storyline": "Les enfants, vous vous souvenez de Tom, le petit chat roux, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver, ils vont découvrir la neige pour la première fois ! Mais les deux compères vont aussi faire la connaissance de leur nouveau voisin : un énorme chien tout poilu, qui se lance très vite à leur poursuite… Que la course en luge commence !"
  },
- "ramayana-tamoul|nitesh-tiwari": {
-  "key": "ramayana-tamoul|nitesh-tiwari",
-  "title": "RAMAYANA - TAMOUL",
-  "director": "Nitesh Tiwari",
-  "cast": "Ranbir Kapoor, Sai Pallavi, Yash",
-  "genre": "Action",
+ "scrooge|ti-west": {
+  "key": "scrooge|ti-west",
+  "title": "SCROOGE",
+  "director": "Ti West",
+  "cast": "Johnny Depp, Rupert Grint, Daisy Ridley",
+  "genre": "Aventure",
   "country": "",
-  "duration_min": 194,
-  "poster": "https://www.ugc.fr/dynamique/films/57/18657/fr/poster/large/9f9441504c3da3a4469548e15ba9cb3d_grey_13.jpg",
+  "duration_min": 116,
+  "poster": "https://www.ugc.fr/dynamique/films/01/17801/fr/poster/large/ee1d9a9f275b9d7332cf8dff0c5dfd27_grey_11.jpg",
   "trailer": "",
-  "storyline": ""
+  "storyline": "Pour changer son futur, Scrooge va revivre son passé."
  },
- "train-tamoul|mysskin": {
-  "key": "train-tamoul|mysskin",
-  "title": "TRAIN - TAMOUL",
-  "director": "Mysskin",
-  "cast": "Vijay Sethupathi, Shruti Haasan, Jayaram",
-  "genre": "Action",
+ "la-famille-indienne|karan-johar": {
+  "key": "la-famille-indienne|karan-johar",
+  "title": "LA FAMILLE INDIENNE",
+  "director": "Karan Johar",
+  "cast": "Shah Rukh Khan, Kajol Devgn, Amitabh Bachchan",
+  "genre": "Romance",
   "country": "",
-  "duration_min": 150,
-  "poster": "https://www.ugc.fr/dynamique/films/09/18709/fr/poster/large/9d450f0760e0dfe9c31cdf4c806f9414_grey_3.jpg",
+  "duration_min": 210,
+  "poster": "https://www.ugc.fr/dynamique/films/85/5485/fr/poster/large/1a5f691db61ef1404623f1abfd4852b1_grey_1.jpg",
   "trailer": "",
-  "storyline": "Un homme lutte contre des individus armés à bord d’un train en marche dans une tentative désespérée de libérer les otages."
+  "storyline": "Un homme d'affaires et sa femme ont beau aimer leurs enfants, ils décident de déshériter leur fils adoptif quand ce dernier épouse une femme d'un milieu social inférieur."
  },
- "peppa-fete-noel|": {
-  "key": "peppa-fete-noel|",
-  "title": "PEPPA FETE NOEL",
-  "director": "",
+ "papa-ou-t-es|basile-monnot-samy-bouyssie": {
+  "key": "papa-ou-t-es|basile-monnot-samy-bouyssie",
+  "title": "PAPA OÙ T'ES ?",
+  "director": "Basile Monnot, Samy Bouyssié",
   "cast": "",
-  "genre": "",
+  "genre": "Documentaire",
   "country": "",
-  "duration_min": 50,
-  "poster": "https://www.ugc.fr/dynamique/films/24/18624/fr/poster/large/6099fc0962b069b0b087541354161411_grey_4.jpg",
+  "duration_min": 101,
+  "poster": "https://www.ugc.fr/dynamique/films/29/18529/fr/poster/large/2d5be7939e2b342391de951db5694ca7_grey_12.jpg",
   "trailer": "",
-  "storyline": "Retrouvez Peppa et toute sa famille au cinéma pour une grande fête de Noël pleine de surprises et d'aventures hivernales. Une sélection de nouveaux épisodes et d'épisodes incontournables de la série à découvrir avec vos proches !"
+  "storyline": "À 27 ans, Nicolas n’a presque aucun souvenir de son enfance et n’a jamais connu son père. Séparé de sa mère à l’âge de trois ans, il a grandi placé entre familles d’accueil et foyers. Décidé à retrouver ce père qui l’a abandonné à la naissance, Nicolas récupère son dossier de l’Aide sociale à l’enfance et se lance sur sa trace. Une enquête qui va le mener jusqu’au Sénégal, à la rencontre de sa famille et d’une histoire qu’il connaît à peine."
  },
  "l-ile-des-souvenirs|joel-crawford-januel-p-mercado": {
   "key": "l-ile-des-souvenirs|joel-crawford-januel-p-mercado",
@@ -1139,41 +1079,29 @@
   "trailer": "",
   "storyline": "Tandis qu’elles fêtent leur dernière soirée ensemble, deux meilleures amies tombent sur un portail mystérieux qui les emmène sur l’île fantastique de Nakali, peuplée de créatures féeriques et mythologiques, tout droit sorties des contes philippins de leur enfance."
  },
- "moulin|laszlo-nemes": {
-  "key": "moulin|laszlo-nemes",
-  "title": "MOULIN",
-  "director": "László Nemes",
-  "cast": "Gilles Lellouche, Lars Eidinger, Louise Bourgoin",
-  "genre": "Drame",
-  "country": "",
-  "duration_min": 134,
-  "poster": "https://www.ugc.fr/dynamique/films/61/18361/fr/poster/large/0f7fb216155bf7bcf7bb69d9e2f65310_grey_16.jpg",
-  "trailer": "",
-  "storyline": "Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable."
- },
- "clayface|james-watkins": {
-  "key": "clayface|james-watkins",
-  "title": "CLAYFACE",
-  "director": "James Watkins",
-  "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan",
-  "genre": "Epouvante-horreur",
-  "country": "",
-  "duration_min": 109,
-  "poster": "https://www.ugc.fr/dynamique/films/90/17490/fr/poster/large/98f14da258dd56c0ff1bcb12a4929e85_grey_23.jpg",
-  "trailer": "",
-  "storyline": "Star hollywoodienne en pleine ascension, Matt Hagen se retrouve atrocement défiguré par un baron du crime. Il se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence… mais altère profondément sa perception de la réalité."
- },
- "la-pat-patrouille-le-film-mission-dino|cal-brunker": {
-  "key": "la-pat-patrouille-le-film-mission-dino|cal-brunker",
-  "title": "LA PAT' PATROUILLE : LE FILM MISSION DINO",
-  "director": "Cal Brunker",
+ "peppa-fete-noel|": {
+  "key": "peppa-fete-noel|",
+  "title": "PEPPA FETE NOEL",
+  "director": "",
   "cast": "",
-  "genre": "Famille",
+  "genre": "",
   "country": "",
-  "duration_min": 88,
-  "poster": "https://www.ugc.fr/dynamique/films/86/17486/fr/poster/large/bb358019448f4fcd5c37b0d19c04fd0d_grey_29.jpg",
+  "duration_min": 50,
+  "poster": "https://www.ugc.fr/dynamique/films/24/18624/fr/poster/large/6099fc0962b069b0b087541354161411_grey_4.jpg",
   "trailer": "",
-  "storyline": "Lorsqu’une mystérieuse tempête surprend leur navire, la Pat’ Patrouille s’échoue sur une île tropicale encore inexplorée… et peuplée de dinosaures !"
+  "storyline": "Retrouvez Peppa et toute sa famille au cinéma pour une grande fête de Noël pleine de surprises et d'aventures hivernales. Une sélection de nouveaux épisodes et d'épisodes incontournables de la série à découvrir avec vos proches !"
+ },
+ "violent-night-2|tommy-wirkola": {
+  "key": "violent-night-2|tommy-wirkola",
+  "title": "VIOLENT NIGHT 2",
+  "director": "Tommy Wirkola",
+  "cast": "David Harbour, Kristen Bell, Jared Harris",
+  "genre": "Action",
+  "country": "",
+  "duration_min": 110,
+  "poster": "https://www.ugc.fr/dynamique/films/03/17503/fr/poster/large/5c713bfabf643dd093071a507cb30c5a_grey_8.jpg",
+  "trailer": "",
+  "storyline": "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez."
  },
  "mochy|jeremie-degruson-yanis-belaid": {
   "key": "mochy|jeremie-degruson-yanis-belaid",
@@ -1187,29 +1115,17 @@
   "trailer": "",
   "storyline": "Mochy est un jeune chien au grand cœur… mais il n’a pas un physique facile… Ça ne l’empêche pas d’avoir un rêve : participer au concours du plus beau chien."
  },
- "kraken|mohamed-chabane-theo-jourdain-rhodes": {
-  "key": "kraken|mohamed-chabane-theo-jourdain-rhodes",
-  "title": "KRAKEN",
-  "director": "Mohamed Chabane, Théo Jourdain Rhodes",
-  "cast": "Alassane Diong, Manon Bresch, Guillaume Gouix",
-  "genre": "Epouvante-horreur",
+ "la-pat-patrouille-le-film-mission-dino|cal-brunker": {
+  "key": "la-pat-patrouille-le-film-mission-dino|cal-brunker",
+  "title": "LA PAT' PATROUILLE : LE FILM MISSION DINO",
+  "director": "Cal Brunker",
+  "cast": "",
+  "genre": "Famille",
   "country": "",
-  "duration_min": 95,
-  "poster": "https://www.ugc.fr/dynamique/films/58/17858/fr/poster/large/cc222386da3f11bb9ae1dae2d1bc65bd_grey_12.jpg",
+  "duration_min": 88,
+  "poster": "https://www.ugc.fr/dynamique/films/86/17486/fr/poster/large/bb358019448f4fcd5c37b0d19c04fd0d_grey_29.jpg",
   "trailer": "",
-  "storyline": "Dans une cité, une tour abandonnée alimente les rumeurs. Alors que des disparitions étranges s'enchaînent, 5 jeunes n’ont plus le choix : y entrer à nouveau. Pris dans un piège mortel, ils vont bientôt comprendre que s'échapper leur sera impossible…"
- },
- "gilles-united|gregoire-ludig": {
-  "key": "gilles-united|gregoire-ludig",
-  "title": "GILLES UNITED",
-  "director": "Grégoire Ludig",
-  "cast": "Grégoire Ludig, Nina Meurisse, Benjamin Tranié",
-  "genre": "Comédie",
-  "country": "",
-  "duration_min": 93,
-  "poster": "https://www.ugc.fr/dynamique/films/06/18606/fr/poster/large/cc53a200dd805194706e1129b675cf4f_grey_3.jpg",
-  "trailer": "",
-  "storyline": "Gilles Le Diben, 41 ans, supervise des démarrages en côte sur les routes de Bretagne. Jusqu’au jour où sa femme Marie, directrice de l'auto-école pour laquelle il travaille sans passion est contrainte de le licencier, et finit par le quitter. Mais Gilles ne va pas se laisser abattre."
+  "storyline": "Lorsqu’une mystérieuse tempête surprend leur navire, la Pat’ Patrouille s’échoue sur une île tropicale encore inexplorée… et peuplée de dinosaures !"
  },
  "viendra-la-revolution|pegah-ahangarani": {
   "key": "viendra-la-revolution|pegah-ahangarani",
@@ -1235,42 +1151,6 @@
   "trailer": "",
   "storyline": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
  },
- "sos-fantomes|ivan-reitman": {
-  "key": "sos-fantomes|ivan-reitman",
-  "title": "SOS FANTOMES",
-  "director": "Ivan Reitman",
-  "cast": "Bill Murray, Dan Aykroyd, Harold Ramis",
-  "genre": "Action",
-  "country": "",
-  "duration_min": 105,
-  "poster": "https://www.ugc.fr/dynamique/films/59/4259/fr/poster/large/19681642_grey_9.jpg",
-  "trailer": "",
-  "storyline": "Peter, Raymond et Egon effectuent des recherches sur la parapsychologie. Virés par le Doyen de la faculté, ils décident de fonder une société destinée à chasser les revenants. Son nom : S.O.S. Fantômes."
- },
- "les-horizons-disparus|julien-elie": {
-  "key": "les-horizons-disparus|julien-elie",
-  "title": "LES HORIZONS DISPARUS",
-  "director": "Julien Elie",
-  "cast": "",
-  "genre": "Documentaire",
-  "country": "",
-  "duration_min": 101,
-  "poster": "https://www.ugc.fr/dynamique/films/68/18568/fr/poster/large/44fdb2229ec5e21f1481da3dfa2519a2_grey_4.jpg",
-  "trailer": "",
-  "storyline": "Boca Chica, Texas. Ce hameau vit au rythme du bruit des vagues. Mais des changements irréversibles bouleversent cette contrée sauvage. L’ombre qui se profile au-dessus de la plage est celle de la fusée de 50 étages de SpaceX, d’Elon Musk, en attente d’être lancée dans l’espace."
- },
- "trop-chaud-le-combat-des-ainees-pour-le-climat|benjamin-weiss": {
-  "key": "trop-chaud-le-combat-des-ainees-pour-le-climat|benjamin-weiss",
-  "title": "TROP CHAUD ! LE COMBAT DES AINEES POUR LE CLIMAT",
-  "director": "Benjamin Weiss",
-  "cast": "",
-  "genre": "Documentaire",
-  "country": "",
-  "duration_min": 80,
-  "poster": "https://www.ugc.fr/dynamique/films/45/18545/fr/poster/large/ef972b33e2489973f0ee768c778bc625_grey_2.jpg",
-  "trailer": "",
-  "storyline": "Des Aînées suisses attaquent leur pays pour son inaction climatique et gagnent devant la justice européenne."
- },
  "le-parfum|tom-tykwer": {
   "key": "le-parfum|tom-tykwer",
   "title": "LE PARFUM",
@@ -1294,6 +1174,18 @@
   "poster": "https://www.ugc.fr/dynamique/films/94/1994/fr/poster/large/8f52852fe7a286ae503d653c607f8912_grey_15.jpg",
   "trailer": "",
   "storyline": "Paris, 1986. Un virus sévit, tuant les amants qui font l’amour sans s’aimer. Alors qu’une multinationale cultive le germe permettant de créer un vaccin, deux bandes rivales se disputent le précieux antidote."
+ },
+ "trop-chaud-le-combat-des-ainees-pour-le-climat|benjamin-weiss": {
+  "key": "trop-chaud-le-combat-des-ainees-pour-le-climat|benjamin-weiss",
+  "title": "TROP CHAUD ! LE COMBAT DES AINEES POUR LE CLIMAT",
+  "director": "Benjamin Weiss",
+  "cast": "",
+  "genre": "Documentaire",
+  "country": "",
+  "duration_min": 80,
+  "poster": "https://www.ugc.fr/dynamique/films/45/18545/fr/poster/large/ef972b33e2489973f0ee768c778bc625_grey_2.jpg",
+  "trailer": "",
+  "storyline": "Des Aînées suisses attaquent leur pays pour son inaction climatique et gagnent devant la justice européenne."
  },
  "carlo-acutis|luca-salmaso": {
   "key": "carlo-acutis|luca-salmaso",
@@ -1355,18 +1247,6 @@
   "trailer": "",
   "storyline": "Pour la première fois de sa vie, Daniel Blake, un menuisier anglais de 59 ans, est contraint de faire appel à laide sociale à la suite de problèmes cardiaques. Mais bien que son médecin lui ait interdit de travailler, il se voit signifier l'obligation d'une recherche d'emploi sous peine de sanction."
  },
- "cinema-paradiso|giuseppe-tornatore": {
-  "key": "cinema-paradiso|giuseppe-tornatore",
-  "title": "CINEMA PARADISO",
-  "director": "Giuseppe Tornatore",
-  "cast": "Philippe Noiret, Jacques Perrin, Salvatore Cascio",
-  "genre": "Comédie Dramatique",
-  "country": "",
-  "duration_min": 123,
-  "poster": "https://www.ugc.fr/dynamique/films/98/398/fr/poster/large/279596_grey_5.jpg",
-  "trailer": "",
-  "storyline": "Salvatore, cinéaste en vogue, se rappelle son passé lorsqu'il tomba amoureux du cinéma et devint ami avec un projectionniste."
- },
  "rashomon|akira-kurosawa": {
   "key": "rashomon|akira-kurosawa",
   "title": "RASHOMON",
@@ -1390,6 +1270,102 @@
   "poster": "https://www.ugc.fr/dynamique/films/30/18430/fr/poster/large/99a165c46cfdf1a5e80547d7317e854c_grey_3.jpg",
   "trailer": "",
   "storyline": "Il était une fois une petite oie à la recherche d’une chaussette verte, un ourson qui avait trouvé un bonnet, un étrange chien au pelage bleu, deux voisins lapins fâchés… et une lérote qui rêvait de neige plutôt que d’hiberner. Ouvrez la malle aux trésors de l’école des loisirs et découvrez Chien Bleu et quatre autres histoires comme vous ne les avez encore jamais vues ni entendues !"
+ },
+ "le-quatuor-a-cornes-la-haut-sur-la-montagne|emmanuelle-gorgiard-benjamin-botella-arnaud-demuynck": {
+  "key": "le-quatuor-a-cornes-la-haut-sur-la-montagne|emmanuelle-gorgiard-benjamin-botella-arnaud-demuynck",
+  "title": "LE QUATUOR A CORNES - LA-HAUT SUR LA MONTAGNE",
+  "director": "Emmanuelle Gorgiard, Benjamin Botella, Arnaud Demuynck",
+  "cast": "",
+  "genre": "Animation",
+  "country": "",
+  "duration_min": 50,
+  "poster": "https://www.ugc.fr/dynamique/films/73/14273/fr/poster/large/4207297_grey_4.jpg",
+  "trailer": "",
+  "storyline": "Programme de 3 courts métrages d’animation."
+ },
+ "monsieur-bout-de-bois|daniel-snaddon-jeroen-jaspaert": {
+  "key": "monsieur-bout-de-bois|daniel-snaddon-jeroen-jaspaert",
+  "title": "MONSIEUR BOUT-DE-BOIS",
+  "director": "Daniel Snaddon, Jeroen Jaspaert",
+  "cast": "",
+  "genre": "Famille",
+  "country": "",
+  "duration_min": 50,
+  "poster": "https://www.ugc.fr/dynamique/films/62/11462/fr/poster/large/119936_grey_10.jpg",
+  "trailer": "",
+  "storyline": "Monsieur Bout-de-Bois mène une vie paisible dans son arbre familial avec Madame Bout-de-Bois et leurs trois enfants. Lors de son footing matinal, il se fait attraper par un chien qui le prend pour un vulgaire bâton. Commence alors pour Monsieur Bout-de-Bois une série d’aventures qui l’entraîneront bien loin de chez lui…"
+ },
+ "gruffalo-de-pere-en-fils|jakob-schuh-max-lang-johannes-weiland": {
+  "key": "gruffalo-de-pere-en-fils|jakob-schuh-max-lang-johannes-weiland",
+  "title": "GRUFFALO, DE PERE EN FILS",
+  "director": "Jakob Schuh, Max Lang, Johannes Weiland",
+  "cast": "",
+  "genre": "Animation",
+  "country": "",
+  "duration_min": 53,
+  "poster": "https://www.ugc.fr/dynamique/films/12/18712/fr/poster/large/8476e2ac768c5221cd67cda165f5e31e_grey_0.jpg",
+  "trailer": "",
+  "storyline": "Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris."
+ },
+ "un-herisson-dans-la-neige|pascale-hecquet-isabelle-favez": {
+  "key": "un-herisson-dans-la-neige|pascale-hecquet-isabelle-favez",
+  "title": "UN HERISSON DANS LA NEIGE",
+  "director": "Pascale Hecquet, Isabelle Favez",
+  "cast": "",
+  "genre": "Famille",
+  "country": "",
+  "duration_min": 50,
+  "poster": "https://www.ugc.fr/dynamique/films/66/14966/fr/poster/large/5823117_grey_13.jpg",
+  "trailer": "",
+  "storyline": "Le monstre de la neige existe-t-il vraiment ? Car sinon, d’où vient la neige ? Et pourquoi est-elle blanche ? Et pourquoi les arbres perdent leurs feuilles avant l’hiver ? Entre science et imaginaire, voici trois contes qui raviront grands et petits à la découverte de l’hiver."
+ },
+ "neige-et-les-arbres-magiques|antoine-lanciaux-sophie-roze-chaitane-conversat": {
+  "key": "neige-et-les-arbres-magiques|antoine-lanciaux-sophie-roze-chaitane-conversat",
+  "title": "NEIGE ET LES ARBRES MAGIQUES",
+  "director": "Antoine Lanciaux, Sophie Roze, Chaïtane Conversat",
+  "cast": "",
+  "genre": "Famille",
+  "country": "",
+  "duration_min": 51,
+  "poster": "https://www.ugc.fr/dynamique/films/92/14992/fr/poster/large/299525_grey_9.jpg",
+  "trailer": "",
+  "storyline": "A la veille des grandes vacances, Prune quitte ses parents pour la traditionnelle « sortie scolaire de fin d’année ». Mais une incroyable tempête de neige s’abat sur la ville … Ce magnifique conte hivernal est précédé de trois histoires charmantes, où les arbres s'animent et jouent un rôle à chaque fois inattendu."
+ },
+ "les-ours-gloutons-au-pole-nord|katerina-karhankova-alexandra-majova": {
+  "key": "les-ours-gloutons-au-pole-nord|katerina-karhankova-alexandra-majova",
+  "title": "LES OURS GLOUTONS AU POLE NORD",
+  "director": "Kateřina Karhánková, Alexandra Májová",
+  "cast": "",
+  "genre": "Famille",
+  "country": "",
+  "duration_min": 50,
+  "poster": "https://www.ugc.fr/dynamique/films/43/16843/fr/poster/large/ef37513dea9c731c91b3344a4f07fd87_grey_468.jpg",
+  "trailer": "",
+  "storyline": "Les mois d’hiver dans leur cabane, Nico et Mika, deux ours inséparables, ont fort à faire : réparer les fuites du toit alors qu’ils préféreraient faire des gâteaux bien au chaud, tenter de résister à l’hibernation en buvant du café pour profiter des joies de la neige… Mais le meilleur moment, c’est quand même partir au bout du monde pour le fameux festival de sorbets organisé par leur amie, Madame Ourse polaire. L’hiver est peut-être la plus belle des quatre saisons même pour les ours après tout !"
+ },
+ "maman-pleut-des-cordes|hugo-de-faucompret-javier-navarro-aviles-dina-velikovskaya": {
+  "key": "maman-pleut-des-cordes|hugo-de-faucompret-javier-navarro-aviles-dina-velikovskaya",
+  "title": "MAMAN PLEUT DES CORDES",
+  "director": "Hugo de Faucompret, Javier Navarro Avilés, Dina Velikovskaya",
+  "cast": "",
+  "genre": "Famille",
+  "country": "",
+  "duration_min": 50,
+  "poster": "https://www.ugc.fr/dynamique/films/79/17079/fr/poster/large/1544960_grey_6.jpg",
+  "trailer": "",
+  "storyline": "Programme de quatre courts métrages."
+ },
+ "paddy-la-petite-souris|linda-hamback": {
+  "key": "paddy-la-petite-souris|linda-hamback",
+  "title": "PADDY LA PETITE SOURIS",
+  "director": "Linda Hambäck",
+  "cast": "",
+  "genre": "Famille",
+  "country": "",
+  "duration_min": 65,
+  "poster": "https://www.ugc.fr/dynamique/films/10/18710/fr/poster/large/2629859_grey_0.jpg",
+  "trailer": "",
+  "storyline": "Tous les animaux parlent du temps où la renarde rodait. Heureusement qu'elle n'a pas été vue depuis longtemps ! Mais lorsque l’écureuil se rend chez l’inspecteur Gordon au sujet d’un vol de noisettes, ce dernier suspecte à nouveau l’animal tant redouté."
  },
  "l-heritage|anja-breien": {
   "key": "l-heritage|anja-breien",
@@ -1415,6 +1391,18 @@
   "trailer": "",
   "storyline": "Walter, un garçon turbulent, ne rêve que des exploits du Roi Arthur et de sa fidèle épée Excalibur. Son père, Charles Dickens, décide alors de lui raconter la vie du « Roi des rois » : Jésus-Christ. Grâce aux talents de conteur et à l’imagination débordante du célèbre romancier, Walter, accompagné de son chat Willa, va vivre une aventure palpitante et découvrir l’une des plus belles histoires de l’humanité."
  },
+ "un-peu-avant-minuit|nicolas-pariser": {
+  "key": "un-peu-avant-minuit|nicolas-pariser",
+  "title": "UN PEU AVANT MINUIT",
+  "director": "Nicolas Pariser",
+  "cast": "Melvil Poupaud, Chiara Mastroianni, Golshifteh Farahani",
+  "genre": "Comédie Dramatique",
+  "country": "",
+  "duration_min": 111,
+  "poster": "https://www.ugc.fr/dynamique/films/53/18353/fr/poster/large/6d9fa130d4f69259a5b7534fb748d186_grey_12.jpg",
+  "trailer": "",
+  "storyline": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
+ },
  "badinter|pierre-godeau": {
   "key": "badinter|pierre-godeau",
   "title": "BADINTER",
@@ -1423,7 +1411,7 @@
   "genre": "Drame",
   "country": "",
   "duration_min": 106,
-  "poster": "https://www.ugc.fr/dynamique/films/59/17859/fr/poster/large/56ebd11f385d74ec9779cc70980a5431_grey_4.jpg",
+  "poster": "https://www.ugc.fr/dynamique/films/59/17859/fr/poster/large/56ebd11f385d74ec9779cc70980a5431_grey_5.jpg",
   "trailer": "",
   "storyline": "En 1972, Robert Badinter voit sa vie basculer lorsqu'il accepte de défendre un homme qui risque la guillotine pour un meurtre qu'il n'a pas commis. Il entame un combat historique qui fera de lui l'homme qui abolira la peine de mort en France."
  },
@@ -1439,6 +1427,30 @@
   "trailer": "",
   "storyline": "Agathe, 23 ans, chimiste brillante et passionnée, rejoint un prestigieux laboratoire parisien pour sa thèse. Son rêve de devenir une grande chercheuse est en passe de devenir réalité mais elle va devoir composer avec une directrice de thèse autoritaire et des collègues hostiles. Dont le flamboyant Charles qui ne compte pas lui rendre la vie facile…"
  },
+ "7h40-ce-matin-la|nicole-garcia": {
+  "key": "7h40-ce-matin-la|nicole-garcia",
+  "title": "7H40 CE MATIN-LÀ",
+  "director": "Nicole Garcia",
+  "cast": "Marion Cotillard, Théodore Pellerin, Artus",
+  "genre": "Comédie Dramatique",
+  "country": "",
+  "duration_min": 115,
+  "poster": "https://www.ugc.fr/dynamique/images/affiches/7h40-ce-matin-la_330x440.jpg",
+  "trailer": "",
+  "storyline": "Automne 2011. Un matin, une femme arrive en lisière d’une ville de la Drôme. Un centre commercial, un garage, une cafétéria où elle se fait engager comme serveuse. Alice a passé vingt ans au Québec, c’est ce qu’elle dit. Dans un garage voisin, elle se lie avec un jeune mécano de vingt-cinq ans, Milo. Sans rien dire d’elle, elle se rapproche de lui, observe sa vie et ses liens troubles avec la jeunesse dorée d’un proche manoir. Milo est en quête de quelque chose, Alice aussi…"
+ },
+ "mystik|azedine-kasri-raphael-quenard": {
+  "key": "mystik|azedine-kasri-raphael-quenard",
+  "title": "MYSTIK",
+  "director": "Azedine Kasri, Raphaël Quenard",
+  "cast": "Raphaël Quenard, François Cluzet, Magalie Lépine Blondeau",
+  "genre": "Comédie",
+  "country": "",
+  "duration_min": 90,
+  "poster": "https://www.ugc.fr/dynamique/films/92/18292/fr/poster/large/4a3994a03e2e35c28deccc76f826d3e1_grey_5.jpg",
+  "trailer": "",
+  "storyline": "Lionel est policier municipal à Casseneuil, petit village du Lot-et-Garonne. Moqué par les siens, il rêve d’être aimé pour ce qu’il est. Lorsque son amour d'enfance Angèle, devenue star d’une émission de télévision qu’elle anime avec son chat Mystik, revient pour une soirée en son hommage, Lionel retombe amoureux. Pour gagner du temps afin de la séduire, Lionel s'embarque dans un projet aventureux : kidnapper Mystik."
+ },
  "les-profs-3|pierre-francois-martin-laval": {
   "key": "les-profs-3|pierre-francois-martin-laval",
   "title": "LES PROFS 3",
@@ -1451,29 +1463,29 @@
   "trailer": "",
   "storyline": "Les cours reprennent à Jules Ferry, le célèbre établissement n’a pas changé sa formule, aux pires élèves, les pires profs ! Lors d’un voyage scolaire, les profs et Boulard sont projetés dans le passé, en pleine bataille napoléonienne. Ils se retrouvent alors à une époque où l’école publique n’existe pas encore, et vont, sans le faire exprès, chambouler le cours de l’Histoire…"
  },
- "nina-roza|genevieve-dulude-de-celles": {
-  "key": "nina-roza|genevieve-dulude-de-celles",
-  "title": "NINA ROZA",
-  "director": "Geneviève Dulude-De Celles",
-  "cast": "Galin Stoev, Sofia Stanina, Ekatarina Stanina",
-  "genre": "Drame",
+ "le-faux-soir|michael-r-roskam": {
+  "key": "le-faux-soir|michael-r-roskam",
+  "title": "LE FAUX SOIR",
+  "director": "Michaël R. Roskam",
+  "cast": "Arieh Worthalter, François Damiens, Mélanie Thierry",
+  "genre": "Comédie",
   "country": "",
-  "duration_min": 103,
-  "poster": "https://www.ugc.fr/dynamique/films/26/18326/fr/poster/large/256c2443d87a7b9e0444cc7bbc757aac_grey_6.jpg",
+  "duration_min": 133,
+  "poster": "https://www.ugc.fr/dynamique/films/88/18288/fr/poster/large/a5a4d6dc634565dcbd1bebcd51108405_grey_6.jpg",
   "trailer": "",
-  "storyline": "La vidéo virale d’une artiste bulgare de 8 ans, prodige de la peinture, circule sur Internet. Ce phénomène attire l’attention d’un collectionneur. Mihail sera dépêché sur place pour évaluer la valeur de la production de la jeune fille. Il devra retourner pour la première fois dans son pays d’origine, près de 30 ans après l’avoir quitté, et affronter les fantômes de son passé."
+  "storyline": "1943. Les Nazis occupent la Belgique et font du quotidien national Le Soir leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir ?"
  },
- "the-quiet-family|kim-jee-woon": {
-  "key": "the-quiet-family|kim-jee-woon",
-  "title": "THE QUIET FAMILY",
-  "director": "Kim Jee-Woon",
-  "cast": "Song Kang-Ho, Min-sik Choi, Jae-yeong Jeong",
-  "genre": "Epouvante-horreur",
+ "lili|germain-aguesse-robin-aguesse": {
+  "key": "lili|germain-aguesse-robin-aguesse",
+  "title": "LILI",
+  "director": "Germain Aguesse, Robin Aguesse",
+  "cast": "",
+  "genre": "Documentaire",
   "country": "",
-  "duration_min": 98,
-  "poster": "https://www.ugc.fr/dynamique/films/41/18441/fr/poster/large/e62c0eb1e040ae358917055329dc75a7_grey_0.jpg",
+  "duration_min": 52,
+  "poster": "https://www.ugc.fr/dynamique/films/45/18245/fr/poster/large/c36f54ac8158f3d9771e7f9053b81b21_grey_0.jpg",
   "trailer": "",
-  "storyline": "La famille Kang gère une auberge de voyageurs dans une contrée perdue au milieu des montagnes. Leur premier client se suicide et la famille décide d'étouffer l'affaire pour ne pas porter préjudice aux affaires. Ce qui déclenche une série d'évènements macabres..."
+  "storyline": "« Il me fallait témoigner, pour révéler à tous, au monde, aux jeunes générations, cette tragédie à nulle autre pareille, afin qu’elle ne se reproduise plus jamais. » Derrière cette admirable volonté se cache une femme au destin hors norme, à la vie marquée à jamais par la mort et l’extermination : Lili Keller-Rosenberg, survivante de la Shoah. Mais comment faire preuve de résilience après avoir vécu un tel drame ? Pourquoi dédier sa vie à la mémoire en témoignant sans relâche depuis près de 50 ans ? Quels ont été les moteurs de cette prise de parole ? Telles sont les thématiques abordées dans « Lili », une plongée bouleversante et passionnante dans les années d’après-guerre, une époque où la parole n’est pas encore libérée et où apparaissent petit à petit les faussaires de l’Histoire."
  },
  "gabin|maxence-voiseux": {
   "key": "gabin|maxence-voiseux",
@@ -1498,6 +1510,18 @@
   "poster": "https://www.ugc.fr/dynamique/films/56/18756/fr/poster/large/5c62964f1014ea88365d5daf32351c78_grey_0.jpg",
   "trailer": "",
   "storyline": "Italie, été 1943 : une jeune veuve fuit la capitale pour son village natal de la Ciociara."
+ },
+ "nina-roza|genevieve-dulude-de-celles": {
+  "key": "nina-roza|genevieve-dulude-de-celles",
+  "title": "NINA ROZA",
+  "director": "Geneviève Dulude-De Celles",
+  "cast": "Galin Stoev, Sofia Stanina, Ekatarina Stanina",
+  "genre": "Drame",
+  "country": "",
+  "duration_min": 103,
+  "poster": "https://www.ugc.fr/dynamique/films/26/18326/fr/poster/large/256c2443d87a7b9e0444cc7bbc757aac_grey_6.jpg",
+  "trailer": "",
+  "storyline": "La vidéo virale d’une artiste bulgare de 8 ans, prodige de la peinture, circule sur Internet. Ce phénomène attire l’attention d’un collectionneur. Mihail sera dépêché sur place pour évaluer la valeur de la production de la jeune fille. Il devra retourner pour la première fois dans son pays d’origine, près de 30 ans après l’avoir quitté, et affronter les fantômes de son passé."
  },
  "merci-d-etre-venu|alain-cavalier": {
   "key": "merci-d-etre-venu|alain-cavalier",
@@ -1535,29 +1559,29 @@
   "trailer": "",
   "storyline": "En l’an 2200, Aline Ruby, détective privée obstinée, et Carlos Rivera son partenaire androïde sont embauchés par un riche homme d’affaires afin de capturer sur Terre une célèbre hackeuse. Au fil de leur enquête, ils seront confrontés aux plus sombres secrets de leur cité."
  },
- "barca-zou|paul-nouhet": {
-  "key": "barca-zou|paul-nouhet",
-  "title": "BARCA ZOU",
-  "director": "Paul Nouhet",
-  "cast": "Gaspar Bellegarde, Noah Harray, Lukas Larrue",
-  "genre": "Comédie",
+ "starship-troopers|paul-verhoeven": {
+  "key": "starship-troopers|paul-verhoeven",
+  "title": "STARSHIP TROOPERS",
+  "director": "Paul Verhoeven",
+  "cast": "Casper Van Dien, Dina Meyer, Denise Richards",
+  "genre": "Action",
   "country": "",
-  "duration_min": 86,
-  "poster": "https://www.ugc.fr/dynamique/films/94/18394/fr/poster/large/1d00ae58db9702ac781dd764ce72ccbe_grey_7.jpg",
+  "duration_min": 131,
+  "poster": "https://www.ugc.fr/dynamique/films/91/2591/fr/poster/large/19178895_grey_7.jpg",
   "trailer": "",
-  "storyline": "L’été de leurs dix-huit ans, Emile, Paul, Hascoët et Léo partent à Barcelone, la Mecque du skateboard, pour leurs premières vacances entre potes. Dix ans plus tard, ils s’appellent et se refont le film."
+  "storyline": ""
  },
- "gosses-de-tokyo|yasujiro-ozu": {
-  "key": "gosses-de-tokyo|yasujiro-ozu",
-  "title": "GOSSES DE TOKYO",
-  "director": "Yasujirô Ozu",
-  "cast": "Tatsuo Saitô, Tomio Aoki, Mitsuko Yoshikawa",
-  "genre": "Comédie Dramatique",
+ "high-life|claire-denis": {
+  "key": "high-life|claire-denis",
+  "title": "HIGH LIFE",
+  "director": "Claire Denis",
+  "cast": "Robert Pattinson, Juliette Binoche, André Benjamin",
+  "genre": "Science Fiction",
   "country": "",
-  "duration_min": 90,
-  "poster": "https://www.ugc.fr/dynamique/films/03/18303/fr/poster/large/a582c5d26d223242cca2a30731da0dff_grey_0.jpg",
+  "duration_min": 113,
+  "poster": "https://www.ugc.fr/dynamique/films/58/12558/fr/poster/large/0410554_grey_36.jpg",
   "trailer": "",
-  "storyline": "Un modeste employé de bureau vit dans la banlieue de Tokyo avec sa famille. Voyant leur père faire des courbettes à son patron, Ryoichi et Keiji lui demandent des explications. Face à sa réponse non satisfaisante, les deux garçons commencent alors une grève de la faim en signe de protestation..."
+  "storyline": "Un groupe de criminels condamnés à mort accepte de commuer leur peine et de devenir les cobayes d’une mission spatiale en dehors du système solaire. Une mission hors normes…"
  },
  "six-mois-dans-la-maison-rose-et-bleue|": {
   "key": "six-mois-dans-la-maison-rose-et-bleue|",
@@ -1570,6 +1594,30 @@
   "poster": "https://www.ugc.fr/dynamique/films/21/18321/fr/poster/large/24feb7074b42bc242e81733b77bc27c0_grey_4.jpg",
   "trailer": "",
   "storyline": ""
+ },
+ "les-braves|lukas-dhont": {
+  "key": "les-braves|lukas-dhont",
+  "title": "LES BRAVES",
+  "director": "Lukas Dhont",
+  "cast": "Emmanuel Macchia, Valentin Campagne, Jonas Wertz",
+  "genre": "Romance",
+  "country": "",
+  "duration_min": 128,
+  "poster": "https://www.ugc.fr/dynamique/films/83/18283/fr/poster/large/f9878d8018f1c89eda8fd60351691840_grey_13.jpg",
+  "trailer": "",
+  "storyline": "Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes."
+ },
+ "barca-zou|paul-nouhet": {
+  "key": "barca-zou|paul-nouhet",
+  "title": "BARCA ZOU",
+  "director": "Paul Nouhet",
+  "cast": "Gaspar Bellegarde, Noah Harray, Lukas Larrue",
+  "genre": "Comédie",
+  "country": "",
+  "duration_min": 86,
+  "poster": "https://www.ugc.fr/dynamique/films/94/18394/fr/poster/large/1d00ae58db9702ac781dd764ce72ccbe_grey_7.jpg",
+  "trailer": "",
+  "storyline": "L’été de leurs dix-huit ans, Emile, Paul, Hascoët et Léo partent à Barcelone, la Mecque du skateboard, pour leurs premières vacances entre potes. Dix ans plus tard, ils s’appellent et se refont le film."
  },
  "avril-et-le-monde-truque|franck-ekinci-christian-desmares": {
   "key": "avril-et-le-monde-truque|franck-ekinci-christian-desmares",
@@ -1595,6 +1643,18 @@
   "trailer": "",
   "storyline": "Ceux qui pensent que la campagne est un lieu calme et paisible se trompent, on y trouve des animaux particulièrement agités, un Renard qui se prend pour une poule, un Lapin qui fait la cigogne et un Canard qui veut remplacer le Père Noël. Si vous voulez prendre des vacances, passez votre chemin?"
  },
+ "le-peuple-loup|tomm-moore-ross-stewart": {
+  "key": "le-peuple-loup|tomm-moore-ross-stewart",
+  "title": "LE PEUPLE LOUP",
+  "director": "Tomm Moore, Ross Stewart",
+  "cast": "",
+  "genre": "Famille",
+  "country": "",
+  "duration_min": 103,
+  "poster": "https://www.ugc.fr/dynamique/films/29/13829/fr/poster/large/2550303_grey_26.jpg",
+  "trailer": "",
+  "storyline": "En Irlande, au temps des superstitions et de la magie, Robyn, une jeune fille de 11 ans, aide son père à chasser la dernière meute de loups. Mais un jour, lors d’une battue en forêt, Robyn rencontre Mebh, petite fille le jour, louve la nuit."
+ },
  "amelie-et-la-metaphysique-des-tubes|mailys-vallade-liane-cho-han": {
   "key": "amelie-et-la-metaphysique-des-tubes|mailys-vallade-liane-cho-han",
   "title": "AMÉLIE ET LA MÉTAPHYSIQUE DES TUBES",
@@ -1606,6 +1666,42 @@
   "poster": "https://www.ugc.fr/dynamique/films/02/16102/fr/poster/large/f647a957739ed7ed593ec845be7c1186_grey_20.jpg",
   "trailer": "",
   "storyline": "Amélie est une petite fille belge née au Japon. Grâce à son amie Nishio-san, le monde n’est qu’aventures et découvertes. Mais le jour de ses trois ans, un événement change le cours de sa vie. Car à cet âge-là pour Amélie tout se joue : le bonheur comme la tragédie."
+ },
+ "que-la-bete-meure|claude-chabrol": {
+  "key": "que-la-bete-meure|claude-chabrol",
+  "title": "QUE LA BETE MEURE",
+  "director": "Claude Chabrol",
+  "cast": "Michel Duchaussoy, Caroline Cellier, Jean Yanne",
+  "genre": "Thriller",
+  "country": "",
+  "duration_min": 113,
+  "poster": "https://www.ugc.fr/dynamique/films/29/17429/fr/poster/large/b0f025d45d6c5f323af0edf2ef693f47_grey_3.jpg",
+  "trailer": "",
+  "storyline": "Alors qu'il revenait de pêcher  au bord de la plage, un enfant est renversé par une voiture. Le conducteur ne s'arrête pas et disparaît au croisement du village. Le père de l'enfant, un écrivain, n'a plus qu'un seul but : la vengeance. Comme la police ne trouve rien, il va mener sa propre enquête..."
+ },
+ "fade-to-black|vernon-zimmerman": {
+  "key": "fade-to-black|vernon-zimmerman",
+  "title": "FADE TO BLACK",
+  "director": "Vernon Zimmerman",
+  "cast": "Dennis Christopher, Linda Kerridge, Tim Thomerson",
+  "genre": "Epouvante-horreur",
+  "country": "",
+  "duration_min": 102,
+  "poster": "https://www.ugc.fr/dynamique/films/44/18744/fr/poster/large/20489131_grey_0.jpg",
+  "trailer": "",
+  "storyline": "Eric Binford est un mordu de cinéma qui ne vit que pour les films. Après une énième humiliation, son esprit bascule définitivement dans la folie et il se met à incarner les plus grands tueurs de l'histoire du cinéma... pour reproduire leurs meurtres !"
+ },
+ "brain-dead-sanglante-paranoia|adam-simon": {
+  "key": "brain-dead-sanglante-paranoia|adam-simon",
+  "title": "BRAIN DEAD - SANGLANTE PARANOIA",
+  "director": "Adam Simon",
+  "cast": "Bill Pullman, Bill Paxton, Bud Cort",
+  "genre": "Epouvante-horreur",
+  "country": "",
+  "duration_min": 100,
+  "poster": "https://www.ugc.fr/dynamique/films/45/18745/fr/poster/large/18907853_grey_0.jpg",
+  "trailer": "",
+  "storyline": "Pour faire avancer ses recherches et sa carrière, le Dr. Rex Martin, brillant neurologue, accepte une opération dangereuse organisée par la mystérieuse entreprise Eunice. Il se rend compte que les visions du meurtrier qu'il a opéré sont maintenant les siennes..."
  },
  "brendan-et-le-secret-de-kells|tomm-moore": {
   "key": "brendan-et-le-secret-de-kells|tomm-moore",
@@ -1643,41 +1739,41 @@
   "trailer": "",
   "storyline": "Un nouveau-né est volé à un couple d'esquimaux par un ours dont la femelle vient de perdre son petit et demeure inconsolable. Le bébé est élevé comme un ourson par ses nouveaux parents."
  },
- "la-bataille-de-gaulle-partie-2-j-ecris-ton-nom|antonin-baudry": {
-  "key": "la-bataille-de-gaulle-partie-2-j-ecris-ton-nom|antonin-baudry",
-  "title": "LA BATAILLE DE GAULLE - PARTIE 2 : J'ÉCRIS TON NOM",
-  "director": "Antonin Baudry",
-  "cast": "Simon Abkarian, Niels Schneider, Anamaria Vartolomei",
-  "genre": "Thriller",
+ "moulin|laszlo-nemes": {
+  "key": "moulin|laszlo-nemes",
+  "title": "MOULIN",
+  "director": "László Nemes",
+  "cast": "Gilles Lellouche, Lars Eidinger, Louise Bourgoin",
+  "genre": "Drame",
   "country": "",
-  "duration_min": 160,
-  "poster": "https://www.ugc.fr/dynamique/films/77/17877/fr/poster/large/feaf214ef84e96e437f8c65e7c540e86_grey_32.jpg",
+  "duration_min": 134,
+  "poster": "https://www.ugc.fr/dynamique/films/61/18361/fr/poster/large/0f7fb216155bf7bcf7bb69d9e2f65310_grey_16.jpg",
   "trailer": "",
-  "storyline": "Juin 1940. La France s'effondre et signe l’armistice. Au milieu du chaos, un homme refuse de céder. Seul contre tous, ce général inconnu s'échappe vers Londres pour sauver ce qu'il reste d'un rêve : la liberté."
+  "storyline": "Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable."
  },
- "l-odyssee|christopher-nolan": {
-  "key": "l-odyssee|christopher-nolan",
-  "title": "L'ODYSSÉE",
-  "director": "Christopher Nolan",
-  "cast": "Matt Damon, Tom Holland, Anne Hathaway",
-  "genre": "Action",
+ "demain-je-tombe-amoureux|martin-provost": {
+  "key": "demain-je-tombe-amoureux|martin-provost",
+  "title": "DEMAIN JE TOMBE AMOUREUX",
+  "director": "Martin Provost",
+  "cast": "Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni",
+  "genre": "Comédie",
   "country": "",
-  "duration_min": 172,
-  "poster": "https://www.ugc.fr/dynamique/images/affiches/l-odyssee-affiche_330x440.jpg",
+  "duration_min": 107,
+  "poster": "https://www.ugc.fr/dynamique/films/64/18064/fr/poster/large/3858f877d88532b0c1a8da62e26b8b2c_grey_15.jpg",
   "trailer": "",
-  "storyline": "L’Odyssée est une épopée mythique tournée à travers le monde qui suit le retour d'Ulysse vers Ithaque. Pour la première fois, la saga fondatrice d'Homère est portée sur les écrans de manière spectaculaire."
+  "storyline": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, découvre que sa femme l’a quitté. Trois rencontres vont alors l’aider à se réinventer."
  },
- "ducobu-et-le-fantome-de-saint-potache|elie-semoun": {
-  "key": "ducobu-et-le-fantome-de-saint-potache|elie-semoun",
-  "title": "DUCOBU ET LE FANTOME DE SAINT POTACHE",
-  "director": "Elie Semoun",
-  "cast": "Charlie Garnier Naslin, Elie Semoun, Émilie Caen",
-  "genre": "Famille",
+ "bourreau-des-coeurs|carine-may-hakim-zouhani": {
+  "key": "bourreau-des-coeurs|carine-may-hakim-zouhani",
+  "title": "BOURREAU DES COEURS",
+  "director": "Carine May, Hakim Zouhani",
+  "cast": "Birane Ba, Zoé Marchal, Fadily Camara",
+  "genre": "Comédie",
   "country": "",
-  "duration_min": 89,
-  "poster": "https://www.ugc.fr/dynamique/films/93/17493/fr/poster/large/54167f9b523fff67b07b2e80f5f9dd71_grey_18.jpg",
+  "duration_min": 93,
+  "poster": "https://www.ugc.fr/dynamique/films/99/18699/fr/poster/large/08b24e7e13ff05b2369df4a7e6c39f43_grey_4.jpg",
   "trailer": "",
-  "storyline": "C’est Halloween, et Ducobu revient pour une aventure pleine de rires et de mystères ! Le professeur Latouche et Mademoiselle Rateau emménagent dans une maison… hantée par le ​ fantôme d'Anatole, le plus grand cancre de l’histoire de l’école Saint-Potache."
+  "storyline": "Moussa est un arnaqueur professionnel, avec sa complice et petite amie de toujours, Tania. Leur méthode : la séduction. Pour leur prochain coup, ils doivent infiltrer le milieu de l’art pour dérober un précieux masque Dogon. Pour y parvenir, Moussa se rapproche d’Awa, une galeriste chargée de la restitution de l’œuvre au Mali. Mais pour la première fois, il peine à jouer son rôle… S’il veut préserver ses projets de vie avec Tania, Moussa doit garder une seule chose en tête : ne pas tomber amoureux."
  },
  "somnambule|tarek-boudali": {
   "key": "somnambule|tarek-boudali",
@@ -1690,6 +1786,18 @@
   "poster": "https://www.ugc.fr/dynamique/films/08/18708/fr/poster/large/7cc9a095fd74998265f8fa82c191593d_grey_2.jpg",
   "trailer": "",
   "storyline": "Adam est somnambule : dès qu’il s’endort, il change totalement de personnalité… et fait des folies. Un matin, en se réveillant, il voit Estelle, la fille de son patron, ligotée dans sa salle de bain. Il n’ a aucun souvenir de ce qui s’est passé. Poursuivi par la police, il doit résoudre ce mystère pour ne pas finir en prison."
+ },
+ "la-troisieme-nuit|daniel-auteuil": {
+  "key": "la-troisieme-nuit|daniel-auteuil",
+  "title": "LA TROISIEME NUIT",
+  "director": "Daniel Auteuil",
+  "cast": "Antoine Reinartz, Daniel Auteuil, Luàna Bajrami",
+  "genre": "Drame",
+  "country": "",
+  "duration_min": 100,
+  "poster": "https://www.ugc.fr/dynamique/films/87/18287/fr/poster/large/4ca72f39697a5357e9ee861ea9b31ede_grey_6.jpg",
+  "trailer": "",
+  "storyline": "Août 1942. En pleine occupation, le gouvernement de Vichy organise une rafle massive de Juifs étrangers. Gilbert Lesage, jeune fonctionnaire au Service Social des Étrangers, est chargé d’organiser une commission de criblage pour statuer sur le sort des Juifs arrêtés, tandis que l’abbé Alexandre Glasberg, humanitaire engagé, manœuvre pour les sauver. Pris entre la bureaucratie de Vichy et les réseaux d’entraide, ils vont devoir s’allier pour défier la machine d’État et risquer l’impensable pour arracher des vies au destin funeste qui leur est promis."
  },
  "shaun-le-mouton-la-beeete-d-halloween|steve-cox-matthew-walker": {
   "key": "shaun-le-mouton-la-beeete-d-halloween|steve-cox-matthew-walker",
@@ -1727,17 +1835,17 @@
   "trailer": "",
   "storyline": "1945. Il est temps d’instruire le procès du régime nazi à Nuremberg. Le psychiatre américain Douglas Kelley doit évaluer la santé mentale des dignitaires du IIIᵉ Reich. Face au manipulateur Hermann Göring, il se retrouve pris dans un rapport de force. S'ouvre alors un duel avec le mal absolu."
  },
- "la-troisieme-nuit|daniel-auteuil": {
-  "key": "la-troisieme-nuit|daniel-auteuil",
-  "title": "LA TROISIEME NUIT",
-  "director": "Daniel Auteuil",
-  "cast": "Antoine Reinartz, Daniel Auteuil, Luàna Bajrami",
-  "genre": "Drame",
+ "vivaldi-et-moi|damiano-michieletto": {
+  "key": "vivaldi-et-moi|damiano-michieletto",
+  "title": "VIVALDI ET MOI",
+  "director": "Damiano Michieletto",
+  "cast": "Tecla Insolia, Michele Riondino, Fabrizia Sacchi",
+  "genre": "Musical",
   "country": "",
-  "duration_min": 100,
-  "poster": "https://www.ugc.fr/dynamique/films/87/18287/fr/poster/large/4ca72f39697a5357e9ee861ea9b31ede_grey_5.jpg",
+  "duration_min": 111,
+  "poster": "https://www.ugc.fr/dynamique/films/00/17900/fr/poster/large/0be6712ea95b821a63891ca86b72ee0e_grey_22.jpg",
   "trailer": "",
-  "storyline": "Août 1942. En pleine occupation, le gouvernement de Vichy organise une rafle massive de Juifs étrangers. Gilbert Lesage, jeune fonctionnaire au Service Social des Étrangers, est chargé d’organiser une commission de criblage pour statuer sur le sort des Juifs arrêtés, tandis que l’abbé Alexandre Glasberg, humanitaire engagé, manœuvre pour les sauver. Pris entre la bureaucratie de Vichy et les réseaux d’entraide, ils vont devoir s’allier pour défier la machine d’État et risquer l’impensable pour arracher des vies au destin funeste qui leur est promis."
+  "storyline": "Au début du XVIIIᵉ siècle, l’Ospedale della Pietà à Venise recueille et forme de jeunes orphelines à la musique. Dissimulées au public, souvent masquées ou derrière une grille, l’orchestre de jeunes filles se produit pour les riches mécènes de l'institution. Cécilia, 20 ans, y excelle en tant que violoniste. Jusqu'au jour où l'arrivée d’un nouveau maître de musique, Antonio Vivaldi, vient bousculer sa vie et celle de l’Ospedale."
  },
  "persepolis|marjane-satrapi-vincent-paronnaud": {
   "key": "persepolis|marjane-satrapi-vincent-paronnaud",
